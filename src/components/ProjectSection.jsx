@@ -20,7 +20,7 @@ const projects = [
         featured: true,
         accentColor: "from-slate-500 to-purple-600",
         status: "Live",
-        highlights: ["Real-time news fetching using APIs"],
+        highlights: ["◉ Real-time news fetching using APIs"],
     },
     {
         id: 7,
@@ -37,7 +37,7 @@ const projects = [
         featured: true,
         accentColor: "from-emerald-500 to-teal-600",
         status: "Live",
-        highlights: ["Dynamic destination and package sections"],
+        highlights: ["◉ Dynamic destination and package sections"],
     },
     {
         id: 1,
@@ -54,7 +54,7 @@ const projects = [
         featured: true,
         accentColor: "from-purple-500 to-indigo-600",
         status: "Live",
-        highlights: ["Intelligent text generation powered by LLaMA"],
+        highlights: ["◉ Intelligent text generation powered by LLaMA"],
     },
     {
         id: 2,
@@ -70,7 +70,7 @@ const projects = [
         featured: true,
         accentColor: "from-blue-500 to-cyan-600",
         status: "Live",
-        highlights: ["Structured courses with detailed learning roadmaps"],
+        highlights: ["◉ Structured courses with detailed learning roadmaps"],
     },
     {
         id: 3,
@@ -86,7 +86,7 @@ const projects = [
             "https://github.com/Sanchay-Kumar-Singh/Grocery-Delivery_Web_App.git",
         accentColor: "from-amber-500 to-orange-600",
         status: "Live",
-        highlights: ["Shopping cart with smooth checkout flow"],
+        highlights: ["◉ Shopping cart with smooth checkout flow"],
     },
     {
         id: 4,
@@ -110,7 +110,7 @@ const projects = [
             "https://github.com/Sanchay-Kumar-Singh/AI-SaaS-Application.git",
         accentColor: "from-rose-500 to-pink-600",
         status: "Live",
-        highlights: ["AI-powered analysis"],
+        highlights: ["◉ AI-powered analysis"],
     },
 ];
 

@@ -208,7 +208,7 @@ export const ProjectsSection = () => {
                     {displayedProjects.map((project) => (
                         <div
                             key={project.id}
-                            className="group bg-background border border-spacing-0.5  border-gray-100/30  rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col  "
+                            className="w-full max-w-[420px] mx-auto group bg-background border border-spacing-0.5 border-gray-100/30 rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col  "
                             onMouseEnter={() => setHoveredProject(project.id)}
                             onMouseLeave={() => setHoveredProject(null)}
                         >
@@ -217,7 +217,7 @@ export const ProjectsSection = () => {
                                 <img
                                     src={project.image}
                                     alt={project.title}
-                                    className="h-full w-full object-cover group-hover:scale-105 transition-all duration-700"
+                                    className="h-full  w-full object-cover group-hover:scale-105 transition-all duration-700"
                                 />
 
                                 {/* Status */}

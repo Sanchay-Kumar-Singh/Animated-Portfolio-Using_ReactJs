@@ -58,7 +58,7 @@ const HeroSection = () => {
               <Briefcase className="h-4 w-4 " /> Currently Accepting new Opportunities
             </div>
               <motion.h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight">
-              <span className="block text-white -mt-3 md:mt-0">I'm&nbsp;Sanchay Kumar Singh</span>
+              <span className="block text-white -mt-2 md:mt-0">I'm&nbsp;Sanchay Kumar Singh</span>
 
               <motion.span
                 className="text-6xl block  bg-linear-to-r from-primary via-indigo-600 to-pink-400 bg-clip-text text-transparent mt-6 md:mt-2"
@@ -118,7 +118,7 @@ const HeroSection = () => {
             <img
               src={sanchay}
               alt="Sanchay Kumar Singh"
-              className="sm:w-100 w-90 h-75 -mt-5 sm:mt-0 sm:h-130 max-w-md rounded-2xl shadow-2xl border border-border object-cover"
+              className="sm:w-100 w-90 h-75 -mt-6 sm:mt-0 sm:h-130 max-w-md rounded-2xl shadow-2xl border border-border object-cover"
             />
           </div>
         </div>

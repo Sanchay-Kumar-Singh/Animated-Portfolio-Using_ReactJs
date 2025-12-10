@@ -11,6 +11,7 @@ import {
   VolumeX,
   Github,
   Linkedin,
+  Award,
 } from "lucide-react";
 
 const navItems = [
@@ -18,7 +19,7 @@ const navItems = [
   { name: "About", href: "#about", icon: User },
   { name: "Skills", href: "#skills", icon: Code },
   { name: "Projects", href: "#projects", icon: Briefcase },
-  { name: "Certicates", href: "#certificates", icon: Briefcase },
+  { name: "Certicates", href: "#certificates", icon: Award},
   { name: "Contact", href: "#contact", icon: Mail },
 ];
 

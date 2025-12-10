@@ -118,7 +118,7 @@ const HeroSection = () => {
             <img
               src={sanchay}
               alt="Sanchay Kumar Singh"
-              className="sm:w-100 w-90 h-75 -mt-8 sm:mt-0 sm:h-130 max-w-md rounded-2xl shadow-2xl border border-border object-cover"
+              className="sm:w-100 w-90 h-75 -mt-9 sm:mt-0 sm:h-130 max-w-md rounded-2xl shadow-2xl border border-border object-cover"
             />
           </div>
         </div>

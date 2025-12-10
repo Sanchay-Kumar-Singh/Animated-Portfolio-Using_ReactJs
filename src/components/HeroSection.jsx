@@ -61,7 +61,7 @@ const HeroSection = () => {
               <span className="block text-white">I'm&nbsp;Sanchay Kumar Singh</span>
 
               <motion.span
-                className="text-6xl block bg-linear-to-r from-primary via-indigo-600 to-pink-400 bg-clip-text text-transparent mt-2"
+                className="text-6xl block  bg-linear-to-r from-primary via-indigo-600 to-pink-400 bg-clip-text text-transparent mt-6 md:mt-2"
                 animate={{ backgroundPosition: ["0%", "100%", "0%"] }}
                 transition={{ duration: 8, repeat: Infinity }}
                 style={{ backgroundSize: "200% 100%" }}

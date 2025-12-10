@@ -54,7 +54,7 @@ const HeroSection = () => {
           
           {/* LEFT CONTENT */}
           <div className="flex-1 text-center lg:text-left max-w-2xl mx-auto lg:mx-0 ">
-            <div className="inline-flex items-center text-indigo-400 gap-2 px-4 py-2 bg-primary/10 border border-primary/20 text-sm font-medium mb-8 -mt-2 md:mt-0 backdrop-blur-sm">
+            <div className="inline-flex items-center text-indigo-400 gap-2 px-4 py-2 bg-primary/10 border border-primary/20 text-sm font-medium mb-8 -mt-3 md:mt-0 backdrop-blur-sm">
               <Briefcase className="h-4 w-4 " /> Currently Accepting new Opportunities
             </div>
               <motion.h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight">

@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, Github, ChevronUp, Star, Code, ChevronDown, MoveRight, Filter, Sparkles, Award, Zap, Play, Eye, Calendar, Users, X } from "lucide-react";
+import { Github, Star, Code, Sparkles,Eye} from "lucide-react";
 import { useState, useRef } from "react";
 import ai from '../assets/certificates/ai.png'
 import data from '../assets/certificates/data.png'
@@ -327,7 +327,7 @@ export const ProjectsSection = () => {
 
                     <div class="flex flex-col items-center bg-white/5 backdrop-blur-xl p-6 rounded-2xl border border-white/10 shadow-lg hover:scale-105 transition-all duration-300">
                         <img src={ai} class="md:h-60 md:w-82 object-cover rounded-lg mb-4" />
-                        <p class="text-center text-white text-lg font-semibold"><span className="text-indigo-400 text-2xl font-bold">LearnTail</span> <br />Artificial Intelligence</p>
+                        <p class="text-center text-white text-lg font-semibold"><span className="text-indigo-400 text-2xl font-bold">LearnTrail</span> <br />Artificial Intelligence</p>
                     </div>
 
                     <div class="flex flex-col items-center bg-white/5 backdrop-blur-xl p-6 rounded-2xl border border-white/10 shadow-lg hover:scale-105 transition-all duration-300">

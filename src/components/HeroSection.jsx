@@ -49,7 +49,7 @@ const HeroSection = () => {
       </div>
 
       {/* MAIN CONTENT */}
-      <div className="container max-w-7xl mx-auto w-full mt-16 sm:mt-0 md:ml-20 md:mr-20" >
+      <div className="container max-w-7xl mx-auto w-full mt-16 sm:mt-0 md:ml-30 md:mr-30" >
         <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-16 lg:gap-20 w-full">
           
           {/* LEFT CONTENT */}
@@ -78,13 +78,6 @@ const HeroSection = () => {
 
             {/* BUTTONS */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mt-8">
-              {/* <a
-                href="#projects"
-                className="px-8 py-4 rounded-xl bg-linear-to-r from-primary to-indigo-600 text-white font-semibold shadow-lg flex items-center gap-3"
-              >
-                <Code className="h-5 w-5" /> View Case Studies
-              </a> */}
-
               <motion.a href="#projects"                 
               className="px-8 py-4 rounded-xl bg-linear-to-r from-primary to-indigo-500 text-white font-semibold shadow-lg flex items-center gap-3"
                 animate={{ backgroundPosition: ["0%", "100%", "0%"] }}
@@ -125,10 +118,10 @@ const HeroSection = () => {
       </div>
 
       {/* SCROLL INDICATOR */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center ">
+      <div className="absolute bottom-1 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center ">
         <div className="text-xs text-indigo-400 mb-5 flex items-center gap-2 px-4 py-2 rounded-full bg-background/80 backdrop-blur-sm border border-border shadow-lg">
           <MousePointerClick className="h-3 w-3" />
-          <span>Explore Technical Portfolio</span>
+           <span>Explore Technical Portfolio</span>
         </div>
 
         <div className="w-5 h-8 border-2 border-white rounded-full flex justify-center">

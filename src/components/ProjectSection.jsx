@@ -164,10 +164,10 @@ export const ProjectsSection = () => {
             id="projects"
             className="relative min-h-screen py-20 md:py-32  bg-linear-to-br from-background via-background to-primary/5 md:-mt-35 "
         >
-            <div className="container mx-auto px-2 sm:px-6 max-w-7xl">
+            <div className="container mx-auto  sm:px-6 max-w-7xl">
                 {/* Header */}
                 <div className="text-center mb-16">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-indigo-400 text-indigo-500 text-sm font-medium mb-6">
+                    <div className="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-primary/10 border border-indigo-400 text-indigo-500 text-sm font-medium mb-6">
                         <Sparkles className="h-4 w-4" />
                         My Projects
                     </div>

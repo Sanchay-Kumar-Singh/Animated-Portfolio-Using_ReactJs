@@ -164,7 +164,7 @@ export const ProjectsSection = () => {
             id="projects"
             className="relative min-h-screen py-20 md:py-32  bg-linear-to-br from-background via-background to-primary/5 md:-mt-35 "
         >
-            <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
+            <div className="container mx-auto px-2 sm:px-6 max-w-7xl">
                 {/* Header */}
                 <div className="text-center mb-16">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-indigo-400 text-indigo-500 text-sm font-medium mb-6">
@@ -208,7 +208,7 @@ export const ProjectsSection = () => {
                     {displayedProjects.map((project) => (
                         <div
                             key={project.id}
-                            className="group w-85 sm:w-full mx-auto bg-background border border-spacing-0.5 border-gray-100/30 rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col "
+                            className="group bg-background border border-spacing-0.5  border-gray-100/30  rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col  "
                             onMouseEnter={() => setHoveredProject(project.id)}
                             onMouseLeave={() => setHoveredProject(null)}
                         >

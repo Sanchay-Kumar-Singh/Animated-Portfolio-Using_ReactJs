@@ -47,7 +47,7 @@ const projects = [
             "An AI-powered platform built with LLaMA. Features intelligent text generation, scalable deployment, and customizable solutions for real-world applications.",
         image: "/projects/project1.png",
         video: "/projects/videos/vante-demo.mp4",
-        tags: ["React", "CSS3", "LlaMa AI API"],
+        tags: ["React.js", "CSS3", "LlaMa AI API"],
         demoUrl: "https://llama-ai-using-react-js.vercel.app/",
         githubUrl:
             "https://github.com/Sanchay-Kumar-Singh/Llama-Ai_Using_React_Js.git",
@@ -64,7 +64,7 @@ const projects = [
             "A responsive E-learning website built with modern design. Features structured courses, detailed roadmaps, and a user-friendly interface for seamless learning.",
         image: "/projects/project2.png",
         video: "/projects/videos/converse-demo.mp4",
-        tags: ["React.js", "Tailwind CSS", "Clerk Authentication"],
+        tags: ["React.js", "Tailwind CSS","Mock API", "Clerk Authentication"],
         demoUrl: "https://e-learning-website-kappa.vercel.app/",
         githubUrl: "https://github.com/Sanchay-Kumar-Singh/E-Learning-Website.git",
         featured: true,

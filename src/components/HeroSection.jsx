@@ -109,7 +109,7 @@ const HeroSection = () => {
             </div>
 
             <div className="mt-6 text-sm text-white">
-              🚀 <span className="text-indigo-400 font-semibold">Available Immediately</span> for Frontend & Full-Stack Roles
+              🚀 <span className="text-indigo-400 font-semibold">Available Immediately</span> for Frontend & Full-Stack Developer Roles
             </div>
           </div>
 
@@ -118,7 +118,7 @@ const HeroSection = () => {
             <img
               src={sanchay}
               alt="Sanchay Kumar Singh"
-              className="sm:w-100 w-90 h-75 -mt-7 sm:mt-0 sm:h-130 max-w-md rounded-2xl shadow-2xl border border-border object-cover"
+              className="sm:w-100 w-70 h-75 -mt-7 sm:mt-0 sm:h-130 max-w-md rounded-2xl shadow-2xl border border-border object-cover"
             />
           </div>
         </div>

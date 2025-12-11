@@ -208,7 +208,7 @@ export const ProjectsSection = () => {
                     {displayedProjects.map((project) => (
                         <div
                             key={project.id}
-                            className="group bg-background border border-spacing-0.5  border-gray-100/30  rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col  "
+                            className="group w-85 sm:w-full mx-auto bg-background border border-spacing-0.5 border-gray-100/30 rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col "
                             onMouseEnter={() => setHoveredProject(project.id)}
                             onMouseLeave={() => setHoveredProject(null)}
                         >

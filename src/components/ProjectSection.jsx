@@ -152,7 +152,7 @@ export const ProjectsSection = () => {
                     key={i}
                     className="flex items-center gap-2 text-sm text-white"
                 >
-                    <div className="w-1.5 h-1.5 bg-primary rounded-full" />
+                    <div className="w-1.5 h-1.5  rounded-full" />
                     {h}
                 </div>
             ))}
@@ -162,13 +162,13 @@ export const ProjectsSection = () => {
     return (
         <section
             id="projects"
-            className="relative min-h-screen py-20 md:py-32  bg-linear-to-br from-background via-background to-primary/5 md:-mt-35 "
+            className="relative min-h-screen py-20 md:py-32  md:-mt-30 "
         >
             <div className="container mx-auto  sm:px-6 max-w-7xl">
                 {/* Header */}
                 <div className="text-center mb-16">
-                    <div className="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-primary/10 border border-indigo-400 text-indigo-500 text-sm font-medium mb-6">
-                        <Sparkles className="h-4 w-4" />
+                    <div className="inline-flex items-center gap-1 px-6  py-4 rounded-full  border  border-indigo-400/80 text-indigo-400 text-sm  font-medium mb-6">
+                        <Sparkles className="h-4 w-4 " />
                         My Projects
                     </div>
 
@@ -280,7 +280,7 @@ export const ProjectsSection = () => {
                                     {project.tags.map((tag, i) => (
                                         <span
                                             key={i}
-                                            className="px-3 py-1 rounded-lg bg-primary/10 text-indigo-400 text-xs border border-white/20"
+                                            className="px-3 py-1 rounded-lg  text-indigo-400 text-xs border border-white/20"
                                         >
                                             {tag}
                                         </span>
@@ -288,7 +288,7 @@ export const ProjectsSection = () => {
                                 </div>
 
                                 {/* Buttons */}
-                                <div className="flex gap-3 pt-4 border-t border-border border-indigo-300">
+                                <div className="flex gap-3 pt-4 border-t  border-indigo-300">
                                     <a
                                         href={project.demoUrl}
                                         target="_blank"

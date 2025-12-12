@@ -68,7 +68,7 @@ const iconImages = {
 };
 
 const SkillBar = ({ level }) => (
-  <div className="w-full h-3 bg-secondary/20 rounded-full overflow-hidden">
+  <div className="w-full h-3  rounded-full overflow-hidden">
     <div
       style={{ width: `${level}%` }}
       className={`h-full transition-all duration-1000 rounded-full ${
@@ -122,7 +122,7 @@ export const SkillsSection = () => {
       : skills.filter((skill) => skill.category === activeCategory);
 
   return (
-    <section id="skills" className="py-28 px-4 bg-linear-to-br from-background via-secondary/5 to-background md:-mt-30">
+    <section id="skills" className="py-28 px-4  md:-mt-30">
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-clip-text bg-linear-to-r text-indigo-400">
@@ -141,7 +141,7 @@ export const SkillsSection = () => {
               className={`px-6 py-2.5 rounded-full font-medium border border-transparent hover:shadow-lg transition ${
                 activeCategory === category.id
                   ? `${category.color} text-white shadow-md`
-                  : "bg-secondary/50 text-white hover:bg-secondary/70"
+                  : " text-white "
               }`}
             >
               {category.label}

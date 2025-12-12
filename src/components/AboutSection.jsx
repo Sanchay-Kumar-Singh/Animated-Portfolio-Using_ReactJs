@@ -52,29 +52,14 @@ const AboutSection = () => {
   };
 
   return (
-    <section id="about" className="relative py-16 md:py-28 px-4 sm:px-6 lg:px-12 bg-linear-to-br from-background via-background to-primary/5 overflow-hidden md:-mt-5">
-
-      {/* Background Shapes */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute w-72 sm:w-96 h-72 sm:h-96 bg-primary/5 rounded-full blur-3xl transition-all duration-1000 ease-out"
-          style={{ transform: `translate(${mousePosition.x * 0.02}px, ${mousePosition.y * 0.02}px)` }} />
-        <div className="absolute w-60 sm:w-80 h-60 sm:h-80 bg-secondary/5 rounded-full blur-3xl transition-all duration-1500 ease-out"
-          style={{ transform: `translate(${mousePosition.x * -0.03}px, ${mousePosition.y * -0.03}px)` }} />
-        <div className="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-size-[64px_64px]" />
-        <div className="absolute top-16 right-8 sm:top-20 sm:right-20 animate-float">
-          <div className="w-6 sm:w-8 h-6 sm:h-8 bg-primary/20 rounded-lg rotate-45" />
-        </div>
-        <div className="absolute bottom-32 left-8 sm:bottom-40 sm:left-20 animate-float animation-delay-2000">
-          <div className="w-5 sm:w-6 h-5 sm:h-6 bg-secondary/20 rounded-full" />
-        </div>
-      </div>
+    <section id="about" className="relative py-16 md:py-28 px-4 sm:px-6 lg:px-12  overflow-hidden md:-mt-5">
 
       <div className="container mx-auto max-w-7xl relative">
 
         {/* Title */}
         <div className="text-center mb-16 md:mb-20 px-2 sm:px-6">
 
-          <div className="inline-flex items-center gap-3 px-4 sm:px-6 py-2 sm:py-3 rounded-2xl border border-indigo-400/20 bg-transparent  mb-6 transition-all duration-500 hover:bg-primary/15 hover:scale-105 group cursor-pointer">
+          <div className="inline-flex items-center gap-3 px-4 sm:px-6 py-2 sm:py-3 rounded-2xl border border-indigo-400/20 bg-transparent  mb-6 transition-all duration-500  hover:scale-105 group cursor-pointer">
             <div className="relative">
               <Sparkles className="h-4 sm:h-5 w-4 sm:w-5 text-white animate-pulse" />
               <div className="absolute -top-1 -right-1 w-2 h-2 bg-indigo-600 rounded-full animate-ping" />
@@ -101,20 +86,20 @@ const AboutSection = () => {
           <div className="xl:col-span-2 space-y-8">
 
             {/* About Card */}
-            <div className="bg-card/50 border border-gray-200/30 rounded-3xl p-6 sm:p-8 backdrop-blur-xl shadow-2xl hover:shadow-3xl hover:border-indigo-500/40 hover:bg-card/60 relative overflow-hidden group">
+            <div className=" border border-gray-200/30 rounded-3xl p-6 sm:p-8 backdrop-blur-xl shadow-2xl hover:shadow-3xl hover:border-indigo-500/40  relative overflow-hidden group">
 
               <div className="absolute inset-0 opacity-5">
-                <div className="absolute top-0 right-0 w-24 sm:w-32 h-24 sm:h-32 bg-primary rounded-full -translate-y-16 translate-x-16" />
-                <div className="absolute bottom-0 left-0 w-20 sm:w-24 h-20 sm:h-24 bg-secondary rounded-full -translate-x-16 translate-y-16" />
+                <div className="absolute top-0 right-0 w-24 sm:w-32 h-24 sm:h-32  rounded-full -translate-y-16 translate-x-16" />
+                <div className="absolute bottom-0 left-0 w-20 sm:w-24 h-20 sm:h-24  rounded-full -translate-x-16 translate-y-16" />
               </div>
 
               <div className="relative flex flex-col md:flex-row items-center gap-6 md:gap-8">
 
                 {/* Image */}
                 <div className="relative shrink-0">
-                  <div className="w-45 h-55 sm:w-35 sm:h-52 rounded-2xl overflow-hidden border-4 border-primary/20 shadow-2xl group-hover:border-primary/40 transition-transform duration-500 ease-out group-hover:scale-105 md:group-hover:scale-110 relative">
+                  <div className="w-45 h-55 sm:w-35 sm:h-52 rounded-2xl overflow-hidden border-4 border-primary/20 shadow-2xl  transition-transform duration-500 ease-out group-hover:scale-105 md:group-hover:scale-110 relative">
                     <img src={sanchay} alt="Sanchay" className="w-full h-full object-cover" />
-                    <div className="absolute -bottom-2 -right-2 w-6 h-6 sm:w-8 sm:h-8 bg-green-500 rounded-full border-4 border-background flex items-center justify-center">
+                    <div className="absolute -bottom-2 -right-2 w-6 h-6 sm:w-8 sm:h-8 bg-green-500 rounded-full border-4  flex items-center justify-center">
                       <div className="w-2 h-2 bg-green-300 rounded-full animate-pulse" />
                     </div>
                   </div>
@@ -131,7 +116,7 @@ const AboutSection = () => {
             </div>
 
             {/* Tech Stack */}
-            <div className="bg-card/50 border border-gray-200/30  rounded-3xl p-6 sm:p-8 backdrop-blur-xl shadow-2xl hover:shadow-3xl hover:border-primary/40 hover:bg-card/60">
+            <div className=" border border-gray-200/30  rounded-3xl p-6 sm:p-8 backdrop-blur-xl shadow-2xl hover:shadow-3xl  ">
 
               <h3 className="text-lg sm:text-2xl font-bold mb-6 text-white flex items-center gap-2">
                 <Code className="h-6 w-6 text-indigo-400" />Tech Stack Overview
@@ -140,16 +125,16 @@ const AboutSection = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
 
                 {techStack.map((stack, index) => (
-                  <div key={index} className="bg-background/50 border border-border rounded-2xl p-3 border-gray-200/30  hover:border-white/50 hover:scale-105 transition-all duration-300">
+                  <div key={index} className=" border  rounded-2xl p-3 border-gray-200/30  hover:border-white/50 hover:scale-105 transition-all duration-300">
 
                     <div className="flex items-center gap-2 mb-4 ">
-                      <div className="p-2 bg-primary/10 rounded-lg text-indigo-400"><Code className="h-4 w-4" /></div>
+                      <div className="p-2  rounded-lg text-indigo-400"><Code className="h-4 w-4" /></div>
                       <h4 className="font-semibold  text-white text-lg">{stack.category}</h4>
                     </div>
 
                     <div className="space-y-2">
                       {stack.items.map((item, i) => (
-                        <div key={i} className="flex items-center gap-2 text-white hover:text-foreground transition">
+                        <div key={i} className="flex items-center gap-2 text-white  transition">
                           <div className="w-1.5 h-1.5 bg-indigo-400 rounded-full animate-pulse" />{item}
                         </div>
                       ))}
@@ -167,7 +152,7 @@ const AboutSection = () => {
           <div className="space-y-8">
 
             {/* Work Together */}
-            <div className="bg-card/50 border border-gray-200/30  rounded-3xl p-6 backdrop-blur-xl shadow-2xl hover:shadow-3xl hover:border-primary/40 hover:bg-card/60">
+            <div className=" border border-gray-200/30  rounded-3xl p-6 backdrop-blur-xl shadow-2xl hover:shadow-3xl ">
 
               <h3 className="text-xl font-bold mb-6 text-center text-white">Let's Work Together</h3>
 
@@ -187,12 +172,12 @@ const AboutSection = () => {
 
               </div>
 
-              <div className="mt-6 p-4 bg-background/50 rounded-xl border border-gray-200/30 ">
+              <div className="mt-6 p-4  rounded-xl border border-gray-200/30 ">
                 <h4 className="font-semibold mb-2 text-center text-white">Quick Connect</h4>
 
                 <div className="flex justify-center gap-4">
                   {socialLinks.map((social, i) => (
-                    <a key={i} href={social.href} className="p-2 bg-background rounded-lg text-white hover:text-primary hover:bg-primary/10 hover:scale-110 transition">
+                    <a key={i} href={social.href} className="p-2  rounded-lg text-white hover:text-indigo-400  hover:scale-110 transition">
                       {social.icon}
                     </a>
                   ))}
@@ -202,7 +187,7 @@ const AboutSection = () => {
             </div>
 
             {/* Why Choose Me */}
-            <div className="bg-card/50 border border-gray-200/30  rounded-3xl p-6 backdrop-blur-xl shadow-2xl hover:shadow-3xl hover:border-primary/40 hover:bg-card/60">
+            <div className=" border border-gray-200/30  rounded-3xl p-6 backdrop-blur-xl shadow-2xl hover:shadow-3xl  ">
 
               <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
                 <Star className="h-5 w-5 text-indigo-400" />Why Choose Me
@@ -210,9 +195,9 @@ const AboutSection = () => {
 
               <div className="space-y-3">
                 {features.map((feature, i) => (
-                  <div key={i} className="flex items-center gap-3 p-2 rounded-lg hover:bg-background/50 hover:scale-105 transition">
+                  <div key={i} className="flex items-center gap-3 p-2 rounded-lg  hover:scale-105 transition">
                     <div className="w-2 h-2 bg-indigo-400 rounded-full animate-pulse" />
-                    <span className="text-white hover:text-foreground">{feature}</span>
+                    <span className="text-white ">{feature}</span>
                   </div>
                 ))}
               </div>

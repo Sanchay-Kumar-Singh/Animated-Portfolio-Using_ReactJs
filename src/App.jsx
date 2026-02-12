@@ -5,7 +5,7 @@ import NotFound from './pages/NotFound';
 import { Home } from './pages/Home';
 const App = () => {
   return (
-  <div className="min-h-screen flex flex-col bg-slate-950">
+  <div className="min-h-screen flex flex-col bg-zinc-950">
       <Toaster position="top-center" />
       <main className="flex-1 container mx-auto px-4 py-8">
         <Routes>

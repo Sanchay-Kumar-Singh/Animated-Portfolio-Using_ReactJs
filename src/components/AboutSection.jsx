@@ -10,7 +10,7 @@ const AboutSection = () => {
 
   const techStack = [
     { category: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "React.js"] },
-    { category: "Backend", items: ["Node.js", "Express", "RESTful API", "MongoDB", "MySql"] },
+    { category: "Backend", items: ["Node.js", "Express", "REST API", "MongoDB", "MySql"] },
     { category: "Tools", items: ["Visual Studio", "Git & GitHub", "Postman", "Vercel", "Canva"] },
     { category: "Programming", items: ["Java ", "Python", "DSA"] }
   ];
@@ -19,7 +19,6 @@ const AboutSection = () => {
     "Full-stack expertise",
     "Clean, maintainable code",
     "Performance optimization",
-    "Agile methodology",
     "Problem-solving",
     "Scalable architecture design",
     "Timely delivery"
@@ -44,8 +43,8 @@ const AboutSection = () => {
 
   const handleDownload = () => {
     const link = document.createElement('a');
-    link.href = '/Sanchay_Kumar_Singh-Resume._.pdf';
-    link.download = 'Sanchay-Kumar-Singh-Resume-2026.pdf';
+    link.href = '/Sanchay_Kumar_Singh_Resume.pdf';
+    link.download = 'Sanchay_Kumar_Singh_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -108,7 +107,7 @@ const AboutSection = () => {
                 <div>
                   <h1 className='text-3xl text-indigo-400 text-center font-bold'>About Me</h1>
                   <p className='text-justify text-white'>
-                    🚀 Hi, I’m Sanchay Kumar Singh, a tech enthusiast passionate about Java programming and Data Structures & Algorithms. 🖐️ I love building modern, responsive, and user-centric web applications that blend design with functionality. I have strong expertise in frontend development (HTML, CSS, JavaScript, Bootstrap 5, Tailwind CSS, React.js, MySQL) and backend development (Node.js, Express.js, MongoDB), enabling me to build complete full-stack applications. I’m also proficient with Git & GitHub for version control and seamless team collaboration. 🧠 With 225+ LeetCode problems solved, I consistently strengthen my problem-solving skills. 🧑‍🎓 I aspire to grow in software or frontend development, applying my skills, creativity, and analytical mindset to deliver impactful and high-quality solutions.
+                    🚀 Hi, I’m Sanchay Kumar Singh, a tech enthusiast passionate about Java programming and Data Structures & Algorithms. 🖐️ I love building modern, responsive, and user-centric web applications that blend design with functionality. I have strong expertise in frontend development (HTML, CSS, JavaScript, Bootstrap 5, Tailwind CSS, React.js, MySQL) and backend development (Node.js, Express.js, MongoDB), enabling me to build complete full-stack applications. I’m also proficient with Git & GitHub for version control and seamless team collaboration. 🧠 With 250+ LeetCode problems solved, I consistently strengthen my problem-solving skills. 🧑‍🎓 I aspire to grow in software or frontend development, applying my skills, creativity, and analytical mindset to deliver impactful and high-quality solutions.
                   </p>
                 </div>
 

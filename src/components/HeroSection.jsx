@@ -8,7 +8,7 @@ export default function HeroSection() {
   const ref = useRef(null);
 
   const handleViewResume = () => {
-    window.open("/Sanchay_Kumar_Singh-Resume._.pdf", "_blank", "noopener,noreferrer");
+    window.open("/Sanchay_Kumar_Singh_Resume.pdf", "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -53,7 +53,7 @@ export default function HeroSection() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mt-8">
             <motion.a
               href="#projects"
-              className="px-8 py-4 rounded-xl bg-linear-to-r from-white/20 to-indigo-500 text-white font-semibold shadow-lg flex items-center gap-3"
+              className="px-8 py-4 rounded-xl bg-linear-to-r from-white via-indigo-600 to-pink-200 text-white font-semibold shadow-lg flex items-center gap-3"
               animate={{ backgroundPosition: ["0%", "100%", "0%"] }}
               transition={{ duration: 8, repeat: Infinity }}
               style={{ backgroundSize: "200% 100%" }}

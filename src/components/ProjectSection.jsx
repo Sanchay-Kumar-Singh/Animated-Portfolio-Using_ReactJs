@@ -22,55 +22,39 @@ const projects = [
         status: "Live",
         highlights: ["◉ Real-time news fetching using APIs"],
     },
-    {
+    // {
+    //     id: 7,
+    //     title: "Travel Website",
+    //     category: "Travel Website",
+    //     description:
+    //         "A responsive Airbnb-inspired travel website built. Features a modern UI, dynamic sections for destinations and packages, and smooth animations for a seamless user experience.",
+    //     image: "/projects/project7.png",
+    //     video: "/projects/videos/nauracare-demo.mp4",
+    //     tags: ["HTML5", "CSS3", "JavaScript(ES6+)"],
+    //     demoUrl: "https://sanchay-airbnb.vercel.app/",
+    //     githubUrl:
+    //         "https://github.com/Sanchay-Kumar-Singh/Airbnb_Travel_Website-Build_Using_Javascript.git",
+    //     featured: true,
+    //     accentColor: "from-emerald-500 to-teal-600",
+    //     status: "Live",
+    //     highlights: ["◉ Dynamic destination and package sections"],
+    // },
+        {
         id: 7,
-        title: "Travel Website",
-        category: "Travel Website",
+        title: "Code Editor",
+        category: "Code Editor",
         description:
-            "A responsive Airbnb-inspired travel website built. Features a modern UI, dynamic sections for destinations and packages, and smooth animations for a seamless user experience.",
+            "Built a simple web-based code editor allows users to write and run code directly in the browser. Implemented a clean and user-friendly interface for easy coding",
         image: "/projects/project7.png",
         video: "/projects/videos/nauracare-demo.mp4",
         tags: ["HTML5", "CSS3", "JavaScript(ES6+)"],
-        demoUrl: "https://sanchay-airbnb.vercel.app/",
+        demoUrl: "https://sanchay-code-editor.vercel.app/",
         githubUrl:
-            "https://github.com/Sanchay-Kumar-Singh/Airbnb_Travel_Website-Build_Using_Javascript.git",
+            "https://github.com/Sanchay-Kumar-Singh/Code_Editor-Bulid-Using-JavaScript.git",
         featured: true,
         accentColor: "from-emerald-500 to-teal-600",
         status: "Live",
-        highlights: ["◉ Dynamic destination and package sections"],
-    },
-    {
-        id: 1,
-        title: "LlaMa Powered AI-Chat",
-        category: "LlaMa Powered AI-Chat",
-        description:
-            "An AI-powered platform built with LLaMA. Features intelligent text generation, scalable deployment, and customizable solutions for real-world applications.",
-        image: "/projects/project1.png",
-        video: "/projects/videos/vante-demo.mp4",
-        tags: ["React.js", "CSS3", "LlaMa AI API"],
-        demoUrl: "https://llama-ai-using-react-js.vercel.app/",
-        githubUrl:
-            "https://github.com/Sanchay-Kumar-Singh/Llama-Ai_Using_React_Js.git",
-        featured: true,
-        accentColor: "from-purple-500 to-indigo-600",
-        status: "Live",
-        highlights: ["◉ Intelligent text generation powered by LLaMA"],
-    },
-    {
-        id: 2,
-        title: "E-Learning Platform",
-        category: "E-Learning Platform",
-        description:
-            "A responsive E-learning website built with modern design. Features structured courses, detailed roadmaps, and a user-friendly interface for seamless learning.",
-        image: "/projects/project2.png",
-        video: "/projects/videos/converse-demo.mp4",
-        tags: ["React.js", "Tailwind CSS","Mock API", "Clerk Authentication"],
-        demoUrl: "https://e-learning-website-kappa.vercel.app/",
-        githubUrl: "https://github.com/Sanchay-Kumar-Singh/E-Learning-Website.git",
-        featured: true,
-        accentColor: "from-blue-500 to-cyan-600",
-        status: "Live",
-        highlights: ["◉ Structured courses with detailed learning roadmaps"],
+        highlights: ["◉ Code Execution & Preview "],
     },
     {
         id: 3,
@@ -88,44 +72,78 @@ const projects = [
         status: "Live",
         highlights: ["◉ Shopping cart with smooth checkout flow"],
     },
+     {
+        id: 1,
+        title: "LlaMa Powered AI-Chat",
+        category: "LlaMa Powered AI-Chat",
+        description:
+            "An AI-powered platform built with the LLaMA large language model, delivering intelligent and context-aware text generation. The system is designed for scalability, fast performance, and easy integration with modern applications.",
+        image: "/projects/project1.png",
+        video: "/projects/videos/vante-demo.mp4",
+        tags: ["React.js", "CSS3", "LlaMa AI API"],
+        demoUrl: "https://llama-ai-using-react-js.vercel.app/",
+        githubUrl:
+            "https://github.com/Sanchay-Kumar-Singh/Llama-Ai_Using_React_Js.git",
+        featured: true,
+        accentColor: "from-purple-500 to-indigo-600",
+        status: "Live",
+        highlights: ["◉ Intelligent text generation powered by LLaMA"],
+    },
     {
         id: 4,
-        title: "AI-SaaS Web Application",
-        category: "AI-SaaS Web Applciation",
+        title: "AI-Powered SaaS Web App",
+        category: "AI-Powered SaaS Web App",
         description:
-            "An AI-SaaS web app offering resume analysis, article and blog content generation, and background removal, delivered through a clean, intuitive, and efficient user interface.",
+            "An AI-Powered SaaS Web App offering resume analysis, article and blog content generation, and background removal, delivered through a clean, intuitive, and efficient user interface.",
         image: "/projects/project4.png",
         video: "/projects/videos/spendlix-demo.mp4",
         tags: [
             "React.js",
             "Tailwind CSS",
-            "Groq API",
+            "Google Gemini API",
             "Clerk Authentication",
             "Node.js",
             "Express.js",
-            "NeonDb",
+            "PostgreSQL (Neon)",
         ],
         demoUrl: "https://sanchaysingh-portfolio.vercel.app/",
         githubUrl:
             "https://github.com/Sanchay-Kumar-Singh/AI-SaaS-Application.git",
         accentColor: "from-rose-500 to-pink-600",
         status: "Live",
-        highlights: ["◉ AI-powered analysis"],
+        highlights: ["◉ AI-powered SaaS Features"],
+        
+    },
+       {
+        id: 2,
+        title: "Finance & Expense Tracker Web App",
+        category: "Finance & Expense Tracker Web App",
+        description:
+            "A responsive finance management application built with a modern UI. Features smart expense tracking, budget insights, and an intuitive dashboard for effortless money management.",
+        image: "/projects/project2.png",
+        video: "/projects/videos/converse-demo.mp4",
+        tags: ["React.js", "Tailwind CSS","Node.js", "Express.js","JWT Authentication","MonogoDb"],
+        demoUrl: "https://sanchaysingh-portfolio.vercel.app/",
+        githubUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense-Tracker-Web-App.git",
+        featured: true,
+        accentColor: "from-blue-500 to-cyan-600",
+        status: "Live",
+        highlights: ["◉ Track and Save"],
     },
 ];
 
 const categoryColors = {
     "Real-Time News Website":
         "from-purple-500/20 to-indigo-600/20 text-purple-600 border-purple-500/30",
-    "Travel Website":
+    "Code Editor":
         "from-blue-500/20 to-cyan-600/20 text-blue-600 border-blue-500/30",
     "LlaMa Powered AI-Chat":
         "from-amber-500/20 to-orange-600/20 text-amber-600 border-amber-500/30",
-    "E-Learning Platform":
+    "Finance & Expense Tracker Web App":
         "from-rose-500/20 to-pink-600/20 text-rose-600 border-rose-500/30",
     "Grocery Web Application":
         "from-violet-500/20 to-purple-600/20 text-violet-600 border-violet-500/30",
-    "AI-SaaS Web Applciation":
+    "AI-Powered SaaS Web App":
         "from-orange-500/20 to-red-600/20 text-orange-600 border-orange-500/30",
 };
 

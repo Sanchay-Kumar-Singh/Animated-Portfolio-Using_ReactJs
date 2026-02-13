@@ -47,7 +47,7 @@ export const ContactSection = () => {
     return (
         <section
             id="contact"
-            className="px-4 md:px-16 lg:px-24 xl:px-32 w-full md:-mt-20"
+            className="px-4 md:px-16 lg:px-24 xl:px-32 w-full md:-mt-30"
         >
             <br />
             <br />

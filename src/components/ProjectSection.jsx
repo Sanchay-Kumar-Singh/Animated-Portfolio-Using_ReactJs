@@ -1,9 +1,10 @@
-import { Github, Star, Code, Sparkles,Eye} from "lucide-react";
+import { Github, Star, Code, Sparkles, Eye } from "lucide-react";
 import { useState, useRef } from "react";
 import ai from '../assets/certificates/ai.png'
 import data from '../assets/certificates/data.png'
 import tcs from '../assets/certificates/tcs.png'
 import java from '../assets/certificates/java.png'
+
 const projects = [
     {
         id: 8,
@@ -39,7 +40,7 @@ const projects = [
     //     status: "Live",
     //     highlights: ["◉ Dynamic destination and package sections"],
     // },
-        {
+    {
         id: 7,
         title: "Code Editor",
         category: "Code Editor",
@@ -72,7 +73,7 @@ const projects = [
         status: "Live",
         highlights: ["◉ Shopping cart with smooth checkout flow"],
     },
-     {
+    {
         id: 1,
         title: "LlaMa Powered AI-Chat",
         category: "LlaMa Powered AI-Chat",
@@ -106,15 +107,15 @@ const projects = [
             "Express.js",
             "PostgreSQL (Neon)",
         ],
-        demoUrl: "https://sanchaysingh-portfolio.vercel.app/",
+        demoUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense-Tracker-Web-App.git",
         githubUrl:
             "https://github.com/Sanchay-Kumar-Singh/AI-SaaS-Application.git",
         accentColor: "from-rose-500 to-pink-600",
         status: "Live",
         highlights: ["◉ AI-powered SaaS Features"],
-        
+
     },
-       {
+    {
         id: 2,
         title: "Finance & Expense Tracker Web App",
         category: "Finance & Expense Tracker Web App",
@@ -122,8 +123,8 @@ const projects = [
             "A responsive finance management application built with a modern UI. Features smart expense tracking, budget insights, and an intuitive dashboard for effortless money management.",
         image: "/projects/project2.png",
         video: "/projects/videos/converse-demo.mp4",
-        tags: ["React.js", "Tailwind CSS","Node.js", "Express.js","JWT Authentication","MonogoDb"],
-        demoUrl: "https://sanchaysingh-portfolio.vercel.app/",
+        tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "JWT Authentication", "MonogoDb"],
+        demoUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense-Tracker-Web-App.git",
         githubUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense-Tracker-Web-App.git",
         featured: true,
         accentColor: "from-blue-500 to-cyan-600",
@@ -146,6 +147,23 @@ const categoryColors = {
     "AI-Powered SaaS Web App":
         "from-orange-500/20 to-red-600/20 text-orange-600 border-orange-500/30",
 };
+const profiles = [
+    {
+        name: "LinkedIn",
+        img: "src/assets/Profiles/image.png",   // replace with your image path
+        link: "https://www.linkedin.com/in/sanchay-kumar-singh-a48155297/",
+    },
+    {
+        name: "GitHub",
+        img: "src/assets/Profiles/image3.png",
+        link: "https://github.com/Sanchay-Kumar-Singh",
+    },
+    {
+        name: "LeetCode",
+        img: "src/assets/Profiles/image2.png",
+        link: "https://leetcode.com/u/Sanchay_Kumar_Singh/",
+    },
+];
 
 export const ProjectsSection = () => {
     const [showAll, setShowAll] = useState(false);
@@ -211,8 +229,8 @@ export const ProjectsSection = () => {
                                     setShowAll(false);
                                 }}
                                 className={`px-6 py-3 rounded-full text-sm font-medium border transition-all ${activeFilter === cat
-                                        ? "bg-indigo-400 text-white border-slate-600"
-                                        : "bg-transparent text-white border-border hover:text-indigo-500 "
+                                    ? "bg-indigo-400 text-white border-slate-600"
+                                    : "bg-transparent text-white border-border hover:text-indigo-500 "
                                     }`}
                             >
                                 {cat}
@@ -242,8 +260,8 @@ export const ProjectsSection = () => {
                                 <div className="absolute top-3 right-3">
                                     <span
                                         className={`px-3 py-1 text-xs rounded-full border backdrop-blur-sm ${project.status === "Live"
-                                                ? "bg-emerald-500/20 text-emerald-600 border-emerald-500/30"
-                                                : "bg-amber-500/20 text-amber-600 border-amber-500/30"
+                                            ? "bg-emerald-500/20 text-emerald-600 border-emerald-500/30"
+                                            : "bg-amber-500/20 text-amber-600 border-amber-500/30"
                                             }`}
                                     >
                                         {project.status}
@@ -262,8 +280,8 @@ export const ProjectsSection = () => {
                                 {/* Hover Actions */}
                                 <div
                                     className={`absolute inset-0 bg-black/50 flex items-center justify-center gap-4 transition-opacity ${hoveredProject === project.id
-                                            ? "opacity-100"
-                                            : "opacity-0"
+                                        ? "opacity-100"
+                                        : "opacity-0"
                                         }`}
                                 >
                                     <a
@@ -311,8 +329,8 @@ export const ProjectsSection = () => {
                                         href={project.demoUrl}
                                         target="_blank"
                                         className={`flex-1 flex items-center  justify-center gap-2 py-2.5 text-sm rounded-lg ${project.demoUrl
-                                                ? "bg-indigo-400 text-white hover:bg-indigo-500/90"
-                                                : "bg-muted text-indigo-600 cursor-not-allowed"
+                                            ? "bg-indigo-400 text-white hover:bg-indigo-500/90"
+                                            : "bg-muted text-indigo-600 cursor-not-allowed"
                                             }`}
                                     >
                                         <Eye size={16} />
@@ -365,6 +383,37 @@ export const ProjectsSection = () => {
                 </div>
 
             </div>
+  <div className="py-16">
+  <h2 className="text-3xl md:text-5xl font-bold text-center mb-12 text-indigo-400">
+    Professional Profiles
+  </h2>
+
+  {/* Boxes */}
+  <div className="flex flex-col md:flex-row justify-center items-center gap-10">
+    {profiles.map((profile, index) => (
+      <div
+        key={index}
+        onClick={() => window.open(profile.link, "_blank")}
+        className="cursor-pointer bg-zinc-950 shadow-md rounded-2xl p-6 w-106 text-center
+                   transform transition duration-300 hover:scale-105 hover:shadow-xl"
+      >
+        {/* Image */}
+        <img
+          src={profile.img}
+          alt={profile.name}
+          className="w-full h-74 object-contain border-2 border-white rounded-xl mb-5 p-3"
+        />
+
+        {/* Name */}
+        <h3 className="text-2xl  font-bold text-white">
+          {profile.name}
+        </h3>
+      </div>
+    ))}
+  </div>
+</div>
+
+
 
 
         </section>

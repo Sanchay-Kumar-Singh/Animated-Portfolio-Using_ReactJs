@@ -109,7 +109,7 @@ const projects = [
         ],
         demoUrl: "https://intellicore-ai-dusky.vercel.app/",
         githubUrl:
-            "",
+            "https://github.com/Sanchay-Kumar-Singh/AI-Powered_SaaS_Web_App_Using-PERN_STACK.git",
         accentColor: "from-rose-500 to-pink-600",
         status: "Live",
         highlights: ["◉ AI-powered SaaS Features"],

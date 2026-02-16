@@ -8,7 +8,7 @@ export default function HeroSection() {
   const ref = useRef(null);
 
   const handleViewResume = () => {
-    window.open("/Sanchay_Kumar_Singh_Resume.pdf", "_blank", "noopener,noreferrer");
+    window.open("/Sanchay_Kumar_Singh_Resume2026.pdf", "_blank", "noopener,noreferrer");
   };
 
   return (

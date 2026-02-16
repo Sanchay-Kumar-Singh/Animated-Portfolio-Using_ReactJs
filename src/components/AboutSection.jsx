@@ -43,8 +43,8 @@ const AboutSection = () => {
 
   const handleDownload = () => {
     const link = document.createElement('a');
-    link.href = '/Sanchay_Kumar_Singh_Resume.pdf';
-    link.download = 'Sanchay_Kumar_Singh_Resume.pdf';
+    link.href = '/Sanchay_Kumar_Singh_Resume2026.pdf';
+    link.download = 'Sanchay_Kumar_Singh_Resume2026.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

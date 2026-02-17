@@ -4,6 +4,10 @@ import ai from '../assets/certificates/ai.png'
 import data from '../assets/certificates/data.png'
 import tcs from '../assets/certificates/tcs.png'
 import java from '../assets/certificates/java.png'
+import linkedinImg from "../assets/image.png";
+import githubImg from "../assets/image3.png";
+import leetcodeImg from "../assets/image2.png";
+
 
 const projects = [
     {

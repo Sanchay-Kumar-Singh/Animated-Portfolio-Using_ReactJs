@@ -150,17 +150,17 @@ const categoryColors = {
 const profiles = [
     {
         name: "LinkedIn",
-        img: "src/assets/Profiles/image.png",   // replace with your image path
+        img: "src/assets/image.png",   // replace with your image path
         link: "https://www.linkedin.com/in/sanchay-kumar-singh-a48155297/",
     },
     {
         name: "GitHub",
-        img: "src/assets/Profiles/image3.png",
+        img: "src/assets/image3.png",
         link: "https://github.com/Sanchay-Kumar-Singh",
     },
     {
         name: "LeetCode",
-        img: "src/assets/Profiles/image2.png",
+        img: "src/assets/image2.png",
         link: "https://leetcode.com/u/Sanchay_Kumar_Singh/",
     },
 ];

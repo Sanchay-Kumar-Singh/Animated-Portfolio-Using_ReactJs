@@ -152,21 +152,21 @@ const categoryColors = {
         "from-orange-500/20 to-red-600/20 text-orange-600 border-orange-500/30",
 };
 const profiles = [
-    {
-        name: "LinkedIn",
-        img: "src/assets/image.png",   // replace with your image path
-        link: "https://www.linkedin.com/in/sanchay-kumar-singh-a48155297/",
-    },
-    {
-        name: "GitHub",
-        img: "src/assets/image3.png",
-        link: "https://github.com/Sanchay-Kumar-Singh",
-    },
-    {
-        name: "LeetCode",
-        img: "src/assets/image2.png",
-        link: "https://leetcode.com/u/Sanchay_Kumar_Singh/",
-    },
+  {
+    name: "LinkedIn",
+    img: linkedinImg,
+    link: "https://www.linkedin.com/in/sanchay-kumar-singh-a48155297/",
+  },
+  {
+    name: "GitHub",
+    img: githubImg,
+    link: "https://github.com/Sanchay-Kumar-Singh",
+  },
+  {
+    name: "LeetCode",
+    img: leetcodeImg,
+    link: "https://leetcode.com/u/Sanchay_Kumar_Singh/",
+  },
 ];
 
 export const ProjectsSection = () => {

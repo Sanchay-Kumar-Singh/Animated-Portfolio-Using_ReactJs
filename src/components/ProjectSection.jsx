@@ -387,35 +387,40 @@ export const ProjectsSection = () => {
                 </div>
 
             </div>
-  <div className="py-16">
+<div className="py-16 px-4">
   <h2 className="text-3xl md:text-5xl font-bold text-center mb-12 text-indigo-400">
     Professional Profiles
   </h2>
 
   {/* Boxes */}
-  <div className="flex flex-col md:flex-row justify-center items-center gap-10">
+  <div className="flex flex-col md:flex-row justify-center items-center gap-8">
     {profiles.map((profile, index) => (
       <div
         key={index}
         onClick={() => window.open(profile.link, "_blank")}
-        className="cursor-pointer bg-zinc-950 shadow-md rounded-2xl p-6 w-106 text-center
-                   transform transition duration-300 hover:scale-105 hover:shadow-xl"
+        className="cursor-pointer bg-zinc-950 shadow-md rounded-2xl 
+                   p-6 w-full max-w-sm text-center
+                   transform transition duration-300 
+                   hover:scale-105 hover:shadow-xl"
       >
         {/* Image */}
-        <img
-          src={profile.img}
-          alt={profile.name}
-          className="w-full h-74 object-contain border-2 border-white rounded-xl mb-5 p-3"
-        />
+        <div className="border-2 border-white rounded-xl p-3">
+          <img
+            src={profile.img}
+            alt={profile.name}
+            className="w-full h-60 object-contain"
+          />
+        </div>
 
         {/* Name */}
-        <h3 className="text-2xl  font-bold text-white">
+        <h3 className="text-xl md:text-2xl font-bold text-white mt-5">
           {profile.name}
         </h3>
       </div>
     ))}
   </div>
 </div>
+
 
 
 

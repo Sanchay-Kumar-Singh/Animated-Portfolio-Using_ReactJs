@@ -128,7 +128,7 @@ const projects = [
         image: "/projects/project2.png",
         video: "/projects/videos/converse-demo.mp4",
         tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "JWT Authentication", "MonogoDb"],
-        demoUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense_Tracker_Web_App_Using-MERN_STACK.git",
+        demoUrl: "https://finance-expense-beta.vercel.app/",
         githubUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense_Tracker_Web_App_Using-MERN_STACK.git",
         featured: true,
         accentColor: "from-blue-500 to-cyan-600",
@@ -420,11 +420,6 @@ export const ProjectsSection = () => {
     ))}
   </div>
 </div>
-
-
-
-
-
         </section>
     );
 };

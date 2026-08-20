@@ -1,32 +1,16 @@
-import { Github, Star, Code, Sparkles, Eye } from "lucide-react";
-import { useState, useRef } from "react";
-import ai from '../assets/certificates/ai.png'
-import data from '../assets/certificates/data.png'
-import tcs from '../assets/certificates/tcs.png'
-import java from '../assets/certificates/java.png'
+import { Github, Star, Code, Sparkles, Eye, Play, X } from "lucide-react";
+import { useState, useEffect } from "react";
+
+import ai from "../assets/certificates/ai.png";
+import data from "../assets/certificates/data.png";
+import tcs from "../assets/certificates/tcs.png";
+import java from "../assets/certificates/java.png";
+
 import linkedinImg from "../assets/image.png";
 import githubImg from "../assets/image3.png";
 import leetcodeImg from "../assets/image2.png";
 
-
 const projects = [
-    {
-        id: 8,
-        title: "Real-Time News Website",
-        category: "Real-Time News Website",
-        description:
-            "Built a responsive news website that fetches real-time news using APIs. Implemented clean UI, dynamic search, and category filters for a smooth user experience.",
-        image: "/projects/project8.png",
-        video: "/projects/videos/genaxix-demo.mp4",
-        tags: ["HTML5", "CSS3", "JavaScript(ES6+)", "Google Gemini News API"],
-        demoUrl: "https://news-website-build-using-javascript.vercel.app/",
-        githubUrl:
-            "https://github.com/Sanchay-Kumar-Singh/Real-Time-News-Website_Using_Javascript.git",
-        featured: true,
-        accentColor: "from-slate-500 to-purple-600",
-        status: "Live",
-        highlights: ["◉ Real-time news fetching using APIs"],
-    },
     // {
     //     id: 7,
     //     title: "Travel Website",
@@ -44,6 +28,7 @@ const projects = [
     //     status: "Live",
     //     highlights: ["◉ Dynamic destination and package sections"],
     // },
+
     {
         id: 7,
         title: "Code Editor",
@@ -59,24 +44,50 @@ const projects = [
         featured: true,
         accentColor: "from-emerald-500 to-teal-600",
         status: "Live",
-        highlights: ["◉ Code Execution & Preview "],
+        highlights: ["◉ Code Execution & Preview"],
     },
+
     {
-        id: 3,
-        title: "Grocery Web Application",
-        category: "Grocery Web Application",
+        id: 8,
+        title: "Real-Time News Website",
+        category: "Real-Time News Website",
         description:
-            "A responsive grocery web app built for everyday needs. Features product listings, shopping cart, and a smooth checkout experience with a modern UI.",
-        image: "/projects/project3.png",
-        video: "/projects/videos/blogni-demo.mp4",
-        tags: ["React.js", "Tailwind CSS", "Mock API", "Custom Authentication"],
-        demoUrl: "https://grocery-delivery-web-app.vercel.app/",
+            "Built a responsive news website that fetches real-time news using APIs. Implemented clean UI, dynamic search, and category filters for a smooth user experience.",
+        image: "/projects/project8.png",
+        video: "/projects/videos/genaxix-demo.mp4",
+        tags: [
+            "HTML5",
+            "CSS3",
+            "JavaScript(ES6+)",
+            "Google Gemini News API",
+        ],
+        demoUrl:
+            "https://news-website-build-using-javascript.vercel.app/",
         githubUrl:
-            "https://github.com/Sanchay-Kumar-Singh/Grocery-Delivery_Web_App.git",
-        accentColor: "from-amber-500 to-orange-600",
+            "https://github.com/Sanchay-Kumar-Singh/Real-Time-News-Website_Using_Javascript.git",
+        featured: true,
+        accentColor: "from-slate-500 to-purple-600",
         status: "Live",
-        highlights: ["◉ Shopping cart with smooth checkout flow"],
+        highlights: ["◉ Real-time news fetching using APIs"],
     },
+
+    // {
+    //     id: 3,
+    //     title: "Grocery Web Application",
+    //     category: "Grocery Web Application",
+    //     description:
+    //         "A responsive grocery web app built for everyday needs. Features product listings, shopping cart, and a smooth checkout experience with a modern UI.",
+    //     image: "/projects/project3.png",
+    //     video: "/projects/videos/blogni-demo.mp4",
+    //     tags: ["React.js", "Tailwind CSS", "Mock API", "Custom Authentication"],
+    //     demoUrl: "https://grocery-delivery-web-app.vercel.app/",
+    //     githubUrl:
+    //         "https://github.com/Sanchay-Kumar-Singh/Grocery-Delivery_Web_App.git",
+    //     accentColor: "from-amber-500 to-orange-600",
+    //     status: "Live",
+    //     highlights: ["◉ Shopping cart with smooth checkout flow"],
+    // },
+
     {
         id: 1,
         title: "LlaMa Powered AI-Chat",
@@ -94,6 +105,33 @@ const projects = [
         status: "Live",
         highlights: ["◉ Intelligent text generation powered by LLaMA"],
     },
+
+    {
+        id: 6,
+        title: "Blog-Platform",
+        category: "Blog Platform",
+        description:
+            "A full-stack blog platform that allows users to create, manage, and explore blog posts through a clean and responsive interface. The platform demonstrates modern web development with React.js, REST APIs, authentication, and database integration.",
+        image: "/projects/project6.png",
+        video: "/projects/videos/blog-demo.mp4",
+        tags: [
+            "React.js",
+            "Tailwind CSS",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "REST API",
+            "JWT Auth",
+        ],
+        demoUrl: "https://blog-platform-4l1r.vercel.app/",
+        githubUrl:
+            "https://github.com/Sanchay-Kumar-Singh/Blog-Platform",
+        featured: true,
+        accentColor: "from-blue-500 to-cyan-600",
+        status: "Live",
+        highlights: ["◉ Create, manage, and explore blog posts"],
+    },
+
     {
         id: 4,
         title: "AI-Powered SaaS Web App",
@@ -106,6 +144,7 @@ const projects = [
             "React.js",
             "Tailwind CSS",
             "Google Gemini API",
+            "Cplipdrop API",
             "Clerk Authentication",
             "Node.js",
             "Express.js",
@@ -117,8 +156,8 @@ const projects = [
         accentColor: "from-rose-500 to-pink-600",
         status: "Live",
         highlights: ["◉ AI-powered SaaS Features"],
-
     },
+
     {
         id: 2,
         title: "Finance & Expense Tracker Web App",
@@ -127,52 +166,147 @@ const projects = [
             "A responsive finance management application built with a modern UI. Features smart expense tracking, budget insights, and an intuitive dashboard for effortless money management.",
         image: "/projects/project2.png",
         video: "/projects/videos/converse-demo.mp4",
-        tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "JWT Authentication", "MonogoDb"],
+        tags: [
+            "React.js",
+            "Tailwind CSS",
+            "Node.js",
+            "Express.js",
+            "JWT Authentication",
+            "MonogoDb",
+        ],
         demoUrl: "https://finance-expense-beta.vercel.app/",
-        githubUrl: "https://github.com/Sanchay-Kumar-Singh/Finance-Expense_Tracker_Web_App_Using-MERN_STACK.git",
+        githubUrl:
+            "https://github.com/Sanchay-Kumar-Singh/Finance-Expense_Tracker_Web_App_Using-MERN_STACK.git",
         featured: true,
         accentColor: "from-blue-500 to-cyan-600",
         status: "Live",
         highlights: ["◉ Track and Save"],
+    },
+
+    {
+        id: 9,
+        title: "TrackPath – Job Application Tracker",
+        category: "Job Application Tracker",
+        description:
+            "A full-stack MERN application designed to help job seekers organize and track their job applications in one place. The platform provides a structured way to manage applications, monitor their progress, and stay organized throughout the job search journey.",
+        image: "/projects/project9.png",
+        video: "/projects/videos/trackpath-demo.mp4",
+        tags: [
+            "React.js",
+            "Tailwind CSS",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "REST API",
+            "JWT Auth",
+        ],
+        demoUrl:
+            "https://track-path-job-application-tracking-kappa.vercel.app/login",
+        githubUrl:
+            "https://github.com/Sanchay-Kumar-Singh/TrackPath-Job_Application_Tracking_System-Using-MERN-Stack",
+        featured: true,
+        accentColor: "from-emerald-500 to-teal-600",
+        status: "Live",
+        highlights: ["◉ Manage and monitor application progress"],
     },
 ];
 
 const categoryColors = {
     "Real-Time News Website":
         "from-purple-500/20 to-indigo-600/20 text-purple-600 border-purple-500/30",
+
     "Code Editor":
         "from-blue-500/20 to-cyan-600/20 text-blue-600 border-blue-500/30",
+
     "LlaMa Powered AI-Chat":
         "from-amber-500/20 to-orange-600/20 text-amber-600 border-amber-500/30",
+
     "Finance & Expense Tracker Web App":
         "from-rose-500/20 to-pink-600/20 text-rose-600 border-rose-500/30",
+
     "Grocery Web Application":
         "from-violet-500/20 to-purple-600/20 text-violet-600 border-violet-500/30",
+
     "AI-Powered SaaS Web App":
         "from-orange-500/20 to-red-600/20 text-orange-600 border-orange-500/30",
+
+    "Blog Platform":
+        "from-blue-500/20 to-cyan-600/20 text-blue-600 border-blue-500/30",
+
+    "Job Application Tracker":
+        "from-emerald-500/20 to-teal-600/20 text-emerald-600 border-emerald-500/30",
 };
+
 const profiles = [
-  {
-    name: "LinkedIn",
-    img: linkedinImg,
-    link: "https://www.linkedin.com/in/sanchay-kumar-singh-a48155297/",
-  },
-  {
-    name: "GitHub",
-    img: githubImg,
-    link: "https://github.com/Sanchay-Kumar-Singh",
-  },
-  {
-    name: "LeetCode",
-    img: leetcodeImg,
-    link: "https://leetcode.com/u/Sanchay_Kumar_Singh/",
-  },
+    {
+        name: "LinkedIn",
+        img: linkedinImg,
+        link: "https://www.linkedin.com/in/sanchay-kumar-singh-a48155297/",
+    },
+    {
+        name: "GitHub",
+        img: githubImg,
+        link: "https://github.com/Sanchay-Kumar-Singh",
+    },
+    {
+        name: "LeetCode",
+        img: leetcodeImg,
+        link: "https://leetcode.com/u/Sanchay_Kumar_Singh/",
+    },
+];
+
+/* =========================================================
+   TECHNICAL DEMONSTRATIONS
+   Only this section is updated
+   ========================================================= */
+
+const technicalDemonstrations = [
+    {
+        name: "File Handling",
+        description:
+            "Demonstration of file handling using Node.js fs module, including create, write, read, append, rename, copy, and delete operations.",
+        img: "/technical/file-handling.png",
+        driveId: "1_E65dtolccVqL36JV7yHgHuCtm-9Z11Z",
+    },
+
+    {
+        name: "Fetching API",
+        description:
+            "Demonstration of fetching API data in React.js using Fetch API and Axios with asynchronous operations and dynamic UI updates.",
+        img: "/technical/fetching-api.png",
+        driveId: "1MBbX5aGJg2iL5BMsBsjHeB9l4mfQx-Gb",
+    },
+
+    {
+        name: "CRUD Operations",
+        description:
+            "Complete CRUD operation demonstration using Node.js, Express.js, MongoDB, and REST APIs.",
+        img: "/technical/crud-operation.png",
+        driveId: "1J3gcAnQWX9GyqWqBBWybnLvAMLxqpslA",
+    },
 ];
 
 export const ProjectsSection = () => {
     const [showAll, setShowAll] = useState(false);
     const [activeFilter, setActiveFilter] = useState("All");
     const [hoveredProject, setHoveredProject] = useState(null);
+
+    /* NEW:
+       Selected technical demonstration */
+    const [selectedDemo, setSelectedDemo] = useState(null);
+
+    /* Lock page scrolling whenever video modal is open */
+    useEffect(() => {
+        if (selectedDemo) {
+            document.body.style.overflow = "hidden";
+        } else {
+            document.body.style.overflow = "";
+        }
+
+        return () => {
+            document.body.style.overflow = "";
+        };
+    }, [selectedDemo]);
 
     const filteredProjects =
         activeFilter === "All"
@@ -192,7 +326,7 @@ export const ProjectsSection = () => {
                     key={i}
                     className="flex items-center gap-2 text-sm text-white"
                 >
-                    <div className="w-1.5 h-1.5  rounded-full" />
+                    <div className="w-1.5 h-1.5 rounded-full" />
                     {h}
                 </div>
             ))}
@@ -200,226 +334,496 @@ export const ProjectsSection = () => {
     );
 
     return (
-        <section
-            id="projects"
-            className="relative min-h-screen py-20 md:py-32  md:-mt-30 "
-        >
-            <div className="container mx-auto  sm:px-6 max-w-7xl">
-                {/* Header */}
-                <div className="text-center mb-16">
-                    <div className="inline-flex items-center gap-1 px-6  py-4 rounded-full  border  border-indigo-400/80 text-indigo-400 text-sm  font-medium mb-6">
-                        <Sparkles className="h-4 w-4 " />
-                        My Projects
+        <>
+            <section
+                id="projects"
+                className="relative min-h-screen py-20 md:py-32 md:-mt-60"
+            >
+                <div className="container mx-auto sm:px-6 max-w-7xl">
+
+                    {/* Header */}
+                    <div className="text-center mb-16">
+                        <div className="inline-flex items-center gap-1 px-6 py-4 rounded-full border border-indigo-400/80 text-indigo-400 text-sm font-medium mb-6">
+                            <Sparkles className="h-4 w-4" />
+                            My Projects
+                        </div>
+
+                        <h2 className="text-4xl sm:text-5xl md:text-6xl text-white font-bold mb-6">
+                            Project
+                            <span className="text-indigo-400 block">
+                                Portfolio
+                            </span>
+                        </h2>
+
+                        <p className="max-w-2xl mx-auto text-white text-lg">
+                            A collection of projects I've built to showcase my
+                            skills in full-stack development and modern web
+                            technologies.
+                        </p>
                     </div>
 
-                    <h2 className="text-4xl sm:text-5xl md:text-6xl text-white font-bold mb-6">
-                        Project <span className="text-indigo-400 block">Portfolio</span>
-                    </h2>
-
-                    <p className="max-w-2xl mx-auto text-white text-lg">
-                        A collection of projects I've built to showcase my skills in
-                        full-stack development and modern web technologies.
-                    </p>
-                </div>
-
-                {/* Filters */}
-                <div className="flex justify-center mb-12">
-                    <div className="flex flex-wrap justify-center gap-2">
-                        {categories.map((cat) => (
-                            <button
-                                key={cat}
-                                onClick={() => {
-                                    setActiveFilter(cat);
-                                    setShowAll(false);
-                                }}
-                                className={`px-6 py-3 rounded-full text-sm font-medium border transition-all ${activeFilter === cat
-                                    ? "bg-indigo-400 text-white border-slate-600"
-                                    : "bg-transparent text-white border-border hover:text-indigo-500 "
+                    {/* Filters */}
+                    <div className="flex justify-center mb-12">
+                        <div className="flex flex-wrap justify-center gap-2">
+                            {categories.map((cat) => (
+                                <button
+                                    key={cat}
+                                    onClick={() => {
+                                        setActiveFilter(cat);
+                                        setShowAll(false);
+                                    }}
+                                    className={`px-6 py-3 rounded-full text-sm font-medium border transition-all ${
+                                        activeFilter === cat
+                                            ? "bg-indigo-400 text-white border-slate-600"
+                                            : "bg-transparent text-white border-border hover:text-indigo-500"
                                     }`}
+                                >
+                                    {cat}
+                                </button>
+                            ))}
+                        </div>
+                    </div>
+
+                    {/* Projects Grid */}
+                    <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+                        {displayedProjects.map((project) => (
+                            <div
+                                key={project.id}
+                                className="group bg-background border border-spacing-0.5 border-gray-100/30 rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col"
+                                onMouseEnter={() =>
+                                    setHoveredProject(project.id)
+                                }
+                                onMouseLeave={() =>
+                                    setHoveredProject(null)
+                                }
                             >
-                                {cat}
-                            </button>
+                                {/* Image */}
+                                <div className="relative h-48 overflow-hidden">
+                                    <img
+                                        src={project.image}
+                                        alt={project.title}
+                                        className="h-full w-full object-cover group-hover:scale-105 transition-all duration-700"
+                                    />
+
+                                    {/* Status */}
+                                    <div className="absolute top-3 right-3">
+                                        <span
+                                            className={`px-3 py-1 text-xs rounded-full border backdrop-blur-sm ${
+                                                project.status === "Live"
+                                                    ? "bg-emerald-500/20 text-emerald-600 border-emerald-500/30"
+                                                    : "bg-amber-500/20 text-amber-600 border-amber-500/30"
+                                            }`}
+                                        >
+                                            {project.status}
+                                        </span>
+                                    </div>
+
+                                    {/* Category */}
+                                    <div className="absolute top-3 left-3">
+                                        <span
+                                            className={`px-3 py-1 text-xs rounded-full border backdrop-blur-sm ${
+                                                categoryColors[
+                                                    project.category
+                                                ] || ""
+                                            }`}
+                                        >
+                                            {project.category}
+                                        </span>
+                                    </div>
+
+                                    {/* Hover Actions */}
+                                    <div
+                                        className={`absolute inset-0 bg-black/50 flex items-center justify-center gap-4 transition-opacity ${
+                                            hoveredProject === project.id
+                                                ? "opacity-100"
+                                                : "opacity-0"
+                                        }`}
+                                    >
+                                        <a
+                                            href={project.githubUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="p-3 rounded-full bg-white/20 text-white border border-white/30 hover:bg-white/30 transition"
+                                        >
+                                            <Code size={20} />
+                                        </a>
+                                    </div>
+                                </div>
+
+                                {/* Content */}
+                                <div className="p-6 flex flex-col flex-1">
+                                    <div className="flex items-start justify-between mb-3">
+                                        <h3 className="text-xl font-bold text-white">
+                                            {project.title}
+                                        </h3>
+
+                                        {project.featured && (
+                                            <div className="flex items-center gap-1 px-2 py-1 rounded-full bg-amber-500/20 text-amber-600 text-xs font-medium border border-amber-500/30">
+                                                <Star
+                                                    size={12}
+                                                    className="fill-amber-500"
+                                                />
+                                                Featured
+                                            </div>
+                                        )}
+                                    </div>
+
+                                    <p className="text-white text-sm mb-4 flex-1">
+                                        {project.description}
+                                    </p>
+
+                                    <ProjectHighlights
+                                        highlights={project.highlights}
+                                    />
+
+                                    <div className="flex flex-wrap gap-2 my-4">
+                                        {project.tags.map((tag, i) => (
+                                            <span
+                                                key={i}
+                                                className="px-3 py-1 rounded-lg text-indigo-400 text-xs border border-white/20"
+                                            >
+                                                {tag}
+                                            </span>
+                                        ))}
+                                    </div>
+
+                                    {/* Buttons */}
+                                    <div className="flex gap-3 pt-4 border-t border-indigo-300">
+                                        <a
+                                            href={project.demoUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className={`flex-1 flex items-center justify-center gap-2 py-2.5 text-sm rounded-lg ${
+                                                project.demoUrl
+                                                    ? "bg-indigo-400 text-white hover:bg-indigo-500/90"
+                                                    : "bg-muted text-indigo-600 cursor-not-allowed"
+                                            }`}
+                                        >
+                                            <Eye size={16} />
+                                            {project.demoUrl
+                                                ? "Live Demo"
+                                                : "Coming Soon"}
+                                        </a>
+
+                                        <a
+                                            href={project.githubUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center justify-center gap-2 py-2.5 px-4 text-sm text-white rounded-lg border border-border hover:border-indigo-400 hover:bg-indigo-600/5 transition"
+                                        >
+                                            <Github size={16} />
+                                            Code
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div
+                                    className={`h-1 w-full bg-linear-to-r ${project.accentColor}`}
+                                />
+                            </div>
                         ))}
                     </div>
                 </div>
 
-                {/* Grid */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8 ">
-                    {displayedProjects.map((project) => (
-                        <div
-                            key={project.id}
-                            className="group bg-background border border-spacing-0.5  border-gray-100/30  rounded-2xl shadow-lg hover:shadow-xl overflow-hidden transition-all flex flex-col  "
-                            onMouseEnter={() => setHoveredProject(project.id)}
-                            onMouseLeave={() => setHoveredProject(null)}
-                        >
-                            {/* Image */}
-                            <div className="relative h-48 overflow-hidden">
-                                <img
-                                    src={project.image}
-                                    alt={project.title}
-                                    className="h-full w-full object-cover group-hover:scale-105 transition-all duration-700"
-                                />
+                <br />
+                <br />
+                <br />
 
-                                {/* Status */}
-                                <div className="absolute top-3 right-3">
-                                    <span
-                                        className={`px-3 py-1 text-xs rounded-full border backdrop-blur-sm ${project.status === "Live"
-                                            ? "bg-emerald-500/20 text-emerald-600 border-emerald-500/30"
-                                            : "bg-amber-500/20 text-amber-600 border-amber-500/30"
-                                            }`}
-                                    >
-                                        {project.status}
-                                    </span>
-                                </div>
+                {/* Certificates */}
+            <div
+    id="certificates"
+    className="w-full py-16 bg-transparent"
+>
+    <h2 className="text-center text-5xl font-bold mb-12 text-indigo-400">
+        Certificates
+    </h2>
 
-                                {/* Category */}
-                                <div className="absolute top-3 left-3">
-                                    <span
-                                        className={`px-3 py-1 text-xs rounded-full border backdrop-blur-sm ${categoryColors[project.category]}`}
-                                    >
-                                        {project.category}
-                                    </span>
-                                </div>
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 px-3 md:px-5 lg:px-6">
 
-                                {/* Hover Actions */}
-                                <div
-                                    className={`absolute inset-0 bg-black/50 flex items-center justify-center gap-4 transition-opacity ${hoveredProject === project.id
-                                        ? "opacity-100"
-                                        : "opacity-0"
-                                        }`}
-                                >
-                                    <a
-                                        href={project.githubUrl}
-                                        target="_blank"
-                                        className="p-3 rounded-full bg-white/20 text-white border border-white/30 hover:bg-white/30 transition"
-                                    >
-                                        <Code size={20} />
-                                    </a>
-                                </div>
-                            </div>
+        {/* AI Certificate */}
+        <div className="flex flex-col items-center w-full bg-white/5 backdrop-blur-xl p-3 rounded-2xl border border-white/10 shadow-lg hover:scale-[1.03] transition-all duration-300">
 
-                            {/* Content */}
-                            <div className="p-6 flex flex-col flex-1 ">
-                                <div className="flex items-start justify-between mb-3">
-                                    <h3 className="text-xl font-bold text-white">{project.title}</h3>
+            <img
+                src={ai}
+                className="w-full h-60 object-cover rounded-xl mb-4"
+                alt="Artificial Intelligence Certificate"
+            />
 
-                                    {project.featured && (
-                                        <div className="flex items-center gap-1 px-2 py-1 rounded-full bg-amber-500/20 text-amber-600 text-xs font-medium border border-amber-500/30">
-                                            <Star size={12} className="fill-amber-500" /> Featured
-                                        </div>
-                                    )}
-                                </div>
-
-                                <p className="text-white text-sm mb-4 flex-1 text-">
-                                    {project.description}
-                                </p>
-
-                                <ProjectHighlights highlights={project.highlights} />
-
-                                <div className="flex flex-wrap gap-2 my-4">
-                                    {project.tags.map((tag, i) => (
-                                        <span
-                                            key={i}
-                                            className="px-3 py-1 rounded-lg  text-indigo-400 text-xs border border-white/20"
-                                        >
-                                            {tag}
-                                        </span>
-                                    ))}
-                                </div>
-
-                                {/* Buttons */}
-                                <div className="flex gap-3 pt-4 border-t  border-indigo-300">
-                                    <a
-                                        href={project.demoUrl}
-                                        target="_blank"
-                                        className={`flex-1 flex items-center  justify-center gap-2 py-2.5 text-sm rounded-lg ${project.demoUrl
-                                            ? "bg-indigo-400 text-white hover:bg-indigo-500/90"
-                                            : "bg-muted text-indigo-600 cursor-not-allowed"
-                                            }`}
-                                    >
-                                        <Eye size={16} />
-                                        {project.demoUrl ? "Live Demo" : "Coming Soon"}
-                                    </a>
-
-                                    <a
-                                        href={project.githubUrl}
-                                        target="_blank"
-                                        className="flex items-center justify-center gap-2 py-2.5 px-4 text-sm text-white rounded-lg border border-border hover:border-indigo-400 hover:bg-indigo-600/5 transition"
-                                    >
-                                        <Github size={16} />
-                                        Code
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div
-                                className={`h-1 w-full bg-linear-to-r ${project.accentColor}`}
-                            />
-                        </div>
-                    ))}
-                </div>
-            </div>
-            <br /><br /><br />
-            <div id="certificates" class="w-full py-16 bg-transparent">
-
-                <h2 class="text-center text-5xl font-bold mb-12 text-indigo-400">Certificates</h2>
-                <div class="grid grid-cols-1 sm:grid-cols-2   lg:grid-cols-4 gap-2 md:ml-20 md:mr-20">
-
-                    <div class="flex flex-col items-center bg-white/5 backdrop-blur-xl p-6 rounded-2xl border border-white/10 shadow-lg hover:scale-105 transition-all duration-300">
-                        <img src={ai} class="md:h-60 md:w-82 object-cover rounded-lg mb-4" />
-                        <p class="text-center text-white text-lg font-semibold"><span className="text-indigo-400 text-2xl font-bold">LearnTrail</span> <br />Artificial Intelligence</p>
-                    </div>
-
-                    <div class="flex flex-col items-center bg-white/5 backdrop-blur-xl p-6 rounded-2xl border border-white/10 shadow-lg hover:scale-105 transition-all duration-300">
-                        <img src={data} class="md:h-60 md:w-82 object-cover rounded-lg mb-4" />
-                        <p class="text-center text-white text-lg font-semibold"> <span className="text-indigo-400 text-2xl font-bold">IBM</span><br />Data Science Tools</p>
-                    </div>
-
-                    <div class="flex flex-col items-center bg-white/5 backdrop-blur-xl p-6 rounded-2xl border border-white/10 shadow-lg hover:scale-105 transition-all duration-300">
-                        <img src={tcs} class="md:h-60 md:w-82 object-cover rounded-lg mb-4" />
-                        <p class="text-center text-white text-lg font-semibold"><span className="text-indigo-400 text-2xl font-bold">TCS</span><br />TCS - Young Professiona</p>
-                    </div>
-                    <div class="flex flex-col items-center bg-white/5 backdrop-blur-xl p-6 rounded-2xl border border-white/10 shadow-lg hover:scale-105 transition-all duration-300">
-                        <img src={java} class="md:h-60 md:w-82 object-cover rounded-lg mb-4" />
-                        <p class="text-center text-white text-lg font-semibold"><span className="text-indigo-400 text-2xl font-bold">CodingNinjas </span><br />Java Programming </p>
-                    </div>
-
-                </div>
-
-            </div>
-<div className="py-16 px-4">
-  <h2 className="text-3xl md:text-5xl font-bold text-center mb-12 text-indigo-400">
-    Professional Profiles
-  </h2>
-
-  {/* Boxes */}
-  <div className="flex flex-col md:flex-row justify-center items-center gap-8">
-    {profiles.map((profile, index) => (
-      <div
-        key={index}
-        onClick={() => window.open(profile.link, "_blank")}
-        className="cursor-pointer bg-zinc-950 shadow-md rounded-2xl 
-                   p-6 w-full max-w-sm text-center
-                   transform transition duration-300 
-                   hover:scale-105 hover:shadow-xl"
-      >
-        {/* Image */}
-        <div className="border-2 border-white rounded-xl p-3">
-          <img
-            src={profile.img}
-            alt={profile.name}
-            className="w-full h-60 object-contain"
-          />
+            <p className="text-center text-white text-lg font-semibold pb-2">
+                <span className="text-indigo-400 text-2xl font-bold">
+                    LearnTrail
+                </span>
+                <br />
+                Artificial Intelligence
+            </p>
         </div>
 
-        {/* Name */}
-        <h3 className="text-xl md:text-2xl font-bold text-white mt-5">
-          {profile.name}
-        </h3>
-      </div>
-    ))}
-  </div>
+        {/* IBM Certificate */}
+        <div className="flex flex-col items-center w-full bg-white/5 backdrop-blur-xl p-3 rounded-2xl border border-white/10 shadow-lg hover:scale-[1.03] transition-all duration-300">
+
+            <img
+                src={data}
+                className="w-full h-60 object-cover rounded-xl mb-4"
+                alt="Data Science Tools Certificate"
+            />
+
+            <p className="text-center text-white text-lg font-semibold pb-2">
+                <span className="text-indigo-400 text-2xl font-bold">
+                    IBM
+                </span>
+                <br />
+                Data Science Tools
+            </p>
+        </div>
+
+        {/* TCS Certificate */}
+        <div className="flex flex-col items-center w-full bg-white/5 backdrop-blur-xl p-3 rounded-2xl border border-white/10 shadow-lg hover:scale-[1.03] transition-all duration-300">
+
+            <img
+                src={tcs}
+                className="w-full h-60 object-cover rounded-xl mb-4"
+                alt="TCS Young Professional Certificate"
+            />
+
+            <p className="text-center text-white text-lg font-semibold pb-2">
+                <span className="text-indigo-400 text-2xl font-bold">
+                    TCS
+                </span>
+                <br />
+                TCS - Young Professional
+            </p>
+        </div>
+
+        {/* Java Certificate */}
+        <div className="flex flex-col items-center w-full bg-white/5 backdrop-blur-xl p-3 rounded-2xl border border-white/10 shadow-lg hover:scale-[1.03] transition-all duration-300">
+
+            <img
+                src={java}
+                className="w-full h-60 object-cover rounded-xl mb-4"
+                alt="Java Programming Certificate"
+            />
+
+            <p className="text-center text-white text-lg font-semibold pb-2">
+                <span className="text-indigo-400 text-2xl font-bold">
+                    CodingNinjas
+                </span>
+                <br />
+                Java Programming
+            </p>
+        </div>
+
+    </div>
 </div>
-        </section>
+                {/* Professional Profiles */}
+                <div className="py-16 px-4">
+                    <h2 className="text-3xl md:text-5xl font-bold text-center mb-12 text-indigo-400">
+                        Professional Profiles
+                    </h2>
+
+                    <div className="flex flex-col md:flex-row justify-center items-center gap-8">
+                        {profiles.map((profile, index) => (
+                            <div
+                                key={index}
+                                onClick={() =>
+                                    window.open(profile.link, "_blank")
+                                }
+                                className="cursor-pointer bg-zinc-950 shadow-md rounded-2xl p-6 w-full max-w-sm text-center transform transition duration-300 hover:scale-105 hover:shadow-xl"
+                            >
+                                <div className="border-2 border-white rounded-xl p-3">
+                                    <img
+                                        src={profile.img}
+                                        alt={profile.name}
+                                        className="w-full h-60 object-contain"
+                                    />
+                                </div>
+
+                                <h3 className="text-xl md:text-2xl font-bold text-white mt-5">
+                                    {profile.name}
+                                </h3>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* =====================================================
+                    TECHNICAL DEMONSTRATIONS
+                    ===================================================== */}
+
+                <div className="py-16 px-4">
+                    <h2 className="text-3xl md:text-5xl font-bold text-center mb-4 text-indigo-400">
+                        Technical Demonstrations
+                    </h2>
+
+                    <p className="text-center text-white/80 max-w-2xl mx-auto mb-12 text-lg">
+                        Practical demonstrations showcasing my understanding
+                        of backend, frontend, API integration, and database
+                        operations.
+                    </p>
+
+                    <div className="flex flex-col md:flex-row justify-center items-center gap-8 max-w-7xl mx-auto">
+
+                        {technicalDemonstrations.map((demo, index) => (
+                            <div
+                                key={index}
+                                onClick={() => {
+                                    if (demo.driveId || demo.videoUrl) {
+                                        setSelectedDemo(demo);
+                                    }
+                                }}
+                                className={`group ${
+                                    demo.driveId || demo.videoUrl
+                                        ? "cursor-pointer"
+                                        : "cursor-not-allowed"
+                                } bg-zinc-950 shadow-md rounded-2xl p-6 w-full max-w-sm text-center transform transition-all duration-300 hover:scale-105 hover:shadow-xl border border-white/10 hover:border-indigo-400/50`}
+                            >
+
+                                {/* Image Container */}
+                                <div className="relative overflow-hidden rounded-xl border-2 border-white/10">
+
+                                    <img
+                                        src={demo.img}
+                                        alt={demo.name}
+                                        className="w-full h-60 object-cover p-4 transition-transform duration-500 group-hover:scale-105"
+                                    />
+
+                                    {/* Dark Hover Overlay */}
+                                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/50 transition-all duration-300 flex items-center justify-center">
+
+                                        {/* Play Button */}
+                                        <div className="w-16 h-16 rounded-full bg-indigo-500/90 flex items-center justify-center opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 shadow-lg">
+                                            <Play
+                                                size={28}
+                                                className="text-white ml-1 fill-white"
+                                            />
+                                        </div>
+                                    </div>
+
+                                    {/* Video Label */}
+                                    <div className="absolute bottom-3 left-3 px-3 py-1.5 rounded-full bg-black/70 backdrop-blur-sm text-white text-xs font-medium flex items-center gap-2">
+                                        <Play
+                                            size={12}
+                                            className="fill-white"
+                                        />
+                                        Watch Demonstration
+                                    </div>
+                                </div>
+
+                                {/* Title */}
+                                <h3 className="text-xl md:text-2xl font-bold text-white mt-5">
+                                    {demo.name}
+                                </h3>
+
+                                {/* Description */}
+                                <p className="text-white/70 text-sm mt-3 leading-relaxed">
+                                    {demo.description}
+                                </p>
+
+                                {/* Watch Button */}
+                                <div className="mt-5 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-indigo-400 text-white text-sm font-medium group-hover:bg-indigo-500 transition-all duration-300">
+                                    <Play
+                                        size={16}
+                                        className="fill-white"
+                                    />
+                                    Watch Video
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* =========================================================
+                VIDEO MODAL
+                ========================================================= */}
+
+            {selectedDemo && (
+                <div
+                    className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/85 backdrop-blur-md px-4 py-6"
+                    onClick={() => setSelectedDemo(null)}
+                >
+                    {/* Modal Container */}
+                    <div
+                        className="relative w-full max-w-5xl max-h-[90vh] bg-zinc-950 border border-white/10 rounded-2xl shadow-2xl overflow-hidden"
+                        onClick={(e) => e.stopPropagation()}
+                    >
+
+                        {/* Header */}
+                        <div className="flex items-center justify-between px-5 py-4 border-b border-white/10">
+                            <div>
+                                <h3 className="text-lg md:text-xl font-bold text-white">
+                                    {selectedDemo.name}
+                                </h3>
+
+                                <p className="text-xs md:text-sm text-white/50 mt-1">
+                                    Technical Demonstration
+                                </p>
+                            </div>
+
+                            {/* Close Button */}
+                            <button
+                                onClick={() => setSelectedDemo(null)}
+                                className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 hover:bg-red-500/80 text-white transition-all duration-300"
+                                aria-label="Close video"
+                            >
+                                <X size={21} />
+                            </button>
+                        </div>
+
+                        {/* Video Area */}
+                        <div className="w-full bg-black p-3 md:p-5">
+
+                            {selectedDemo.driveId ? (
+                                <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-black border border-white/10">
+
+                                    <iframe
+                                        src={`https://drive.google.com/file/d/${selectedDemo.driveId}/preview`}
+                                        title={selectedDemo.name}
+                                        className="absolute inset-0 w-full h-full"
+                                        allow="autoplay; fullscreen"
+                                        allowFullScreen
+                                        frameBorder="0"
+                                    />
+                                </div>
+                            ) : selectedDemo.videoUrl ? (
+                                <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-black border border-white/10">
+
+                                    <video
+                                        src={selectedDemo.videoUrl}
+                                        controls
+                                        autoPlay
+                                        playsInline
+                                        className="absolute inset-0 w-full h-full object-contain"
+                                    />
+
+                                </div>
+                            ) : (
+                                <div className="aspect-video flex items-center justify-center text-white/60">
+                                    Video coming soon
+                                </div>
+                            )}
+
+                        </div>
+
+                        {/* Bottom Information */}
+                        <div className="px-5 py-4 border-t border-white/10">
+
+                            <p className="text-white/70 text-sm leading-relaxed">
+                                {selectedDemo.description}
+                            </p>
+
+                            <div className="flex justify-end mt-4">
+                                <button
+                                    onClick={() => setSelectedDemo(null)}
+                                    className="px-5 py-2 rounded-lg bg-indigo-400 hover:bg-indigo-500 text-white text-sm font-medium transition-all"
+                                >
+                                    Close
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            )}
+        </>
     );
 };

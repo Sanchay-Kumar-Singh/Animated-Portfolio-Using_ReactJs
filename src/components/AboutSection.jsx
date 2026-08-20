@@ -8,12 +8,49 @@ const AboutSection = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [counter, setCounter] = useState(0);
 
-  const techStack = [
-    { category: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "React.js"] },
-    { category: "Backend", items: ["Node.js", "Express", "REST API", "MongoDB", "MySql"] },
-    { category: "Tools", items: ["Visual Studio", "Git & GitHub", "Postman", "Vercel", "Canva"] },
-    { category: "Programming", items: ["Java ", "Python", "DSA"] }
-  ];
+const techStack = [
+  {
+    category: "Frontend",
+    items: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap 5",
+      "Tailwind CSS",
+      "React.js"
+    ]
+  },
+  {
+    category: "Backend",
+    items: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "MongoDB",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  {
+    category: "Tools & DevOps",
+    items: [
+      "Git & GitHub",
+      "Docker",
+      "Postman",
+      "Thunder Client",
+      "Vercel",
+      "VS Code"
+    ]
+  },
+  {
+    category: "Programming",
+    items: [
+      "Java",
+      "Python",
+      "DSA"
+    ]
+  }
+];
 
   const features = [
     "Full-stack expertise",
@@ -43,8 +80,8 @@ const AboutSection = () => {
 
   const handleDownload = () => {
     const link = document.createElement('a');
-    link.href = '/Sanchay_Kumar_Singh_Resume2026.pdf';
-    link.download = 'Sanchay_Kumar_Singh_Resume2026.pdf';
+    link.href = '/Sanchay_Kumar_Singh_Resume(2026).pdf';
+    link.download = 'Sanchay_Kumar_Singh_Resume(2026).pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -107,7 +144,15 @@ const AboutSection = () => {
                 <div>
                   <h1 className='text-3xl text-indigo-400 text-center font-bold'>About Me</h1>
                   <p className='text-justify text-white'>
-                    🚀 Hi, I’m Sanchay Kumar Singh, a tech enthusiast passionate about Java programming and Data Structures & Algorithms. 🖐️ I love building modern, responsive, and user-centric web applications that blend design with functionality. I have strong expertise in frontend development (HTML, CSS, JavaScript, Bootstrap 5, Tailwind CSS, React.js, MySQL) and backend development (Node.js, Express.js, MongoDB), enabling me to build complete full-stack applications. I’m also proficient with Git & GitHub for version control and seamless team collaboration. 🧠 With 250+ LeetCode problems solved, I consistently strengthen my problem-solving skills. 🧑‍🎓 I aspire to grow in software or frontend development, applying my skills, creativity, and analytical mindset to deliver impactful and high-quality solutions.
+                    🚀I’m Sanchay Kumar Singh, a Full-Stack Developer and Computer Science Engineering graduate focused on building scalable, responsive, and user-centric web applications. I have hands-on experience with HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Node.js, Express.js, MongoDB, PostgreSQL, REST APIs, and Docker.
+
+
+
+I’ve built AI-powered SaaS platforms, finance applications, and full-stack APIs, with practical exposure to Generative AI, LLMs, RAG, LangChain, and FAISS. With 285+ LeetCode problems solved and a Top 5% global ranking, I bring strong problem-solving and DSA skills. I also ranked 7,908 among 146,922 participants globally in TCS CodeVita 2025.
+
+
+
+I’m passionate about turning real-world problems into clean, scalable, and impactful software solutions.
                   </p>
                 </div>
 

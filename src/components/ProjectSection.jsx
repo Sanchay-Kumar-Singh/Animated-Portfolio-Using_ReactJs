@@ -649,181 +649,632 @@ export const ProjectsSection = () => {
                     TECHNICAL DEMONSTRATIONS
                     ===================================================== */}
 
-                <div className="py-16 px-4">
-                    <h2 className="text-3xl md:text-5xl font-bold text-center mb-4 text-indigo-400">
-                        Technical Demonstrations
-                    </h2>
+              <div className="py-12 sm:py-16 px-3 sm:px-4">
 
-                    <p className="text-center text-white/80 max-w-2xl mx-auto mb-12 text-lg">
-                        Practical demonstrations showcasing my understanding
-                        of backend, frontend, API integration, and database
-                        operations.
+        {/* Section Heading */}
+        <h2
+            className="
+                text-3xl
+                sm:text-4xl
+                md:text-5xl
+                font-bold
+                text-center
+                mb-3
+                sm:mb-4
+                text-indigo-400
+            "
+        >
+            Technical Demonstrations
+        </h2>
+
+        <p
+            className="
+                text-center
+                text-white/80
+                w-full
+                max-w-2xl
+                mx-auto
+                mb-8
+                sm:mb-12
+                text-sm
+                sm:text-base
+                md:text-lg
+                leading-relaxed
+                px-2
+            "
+        >
+            Practical demonstrations showcasing my understanding
+            of backend, frontend, API integration, and database
+            operations.
+        </p>
+
+        {/* =========================================================
+            DEMONSTRATION CARDS
+        ========================================================= */}
+
+        <div
+            className="
+                grid
+                grid-cols-1
+                sm:grid-cols-2
+                lg:grid-cols-3
+                gap-5
+                sm:gap-6
+                lg:gap-8
+                w-full
+                max-w-7xl
+                mx-auto
+            "
+        >
+            {technicalDemonstrations.map((demo, index) => (
+                <div
+                    key={index}
+                    onClick={() => {
+                        if (demo.driveId || demo.videoUrl) {
+                            setSelectedDemo(demo);
+                        }
+                    }}
+                    className={`
+                        group
+                        ${
+                            demo.driveId || demo.videoUrl
+                                ? "cursor-pointer"
+                                : "cursor-not-allowed"
+                        }
+                        bg-zinc-950
+                        shadow-md
+                        rounded-xl
+                        sm:rounded-2xl
+                        p-3
+                        sm:p-5
+                        md:p-6
+                        w-full
+                        text-center
+                        transform
+                        transition-all
+                        duration-300
+                        hover:scale-[1.02]
+                        sm:hover:scale-105
+                        hover:shadow-xl
+                        border
+                        border-white/10
+                        hover:border-indigo-400/50
+                    `}
+                >
+
+                    {/* =================================================
+                        IMAGE CONTAINER
+                    ================================================= */}
+
+                    <div
+                        className="
+                            relative
+                            w-full
+                            overflow-hidden
+                            rounded-lg
+                            sm:rounded-xl
+                            border-2
+                            border-white/10
+                            bg-zinc-900
+                        "
+                    >
+                        <img
+                            src={demo.img}
+                            alt={demo.name}
+                            className="
+                                w-full
+                                h-48
+                                sm:h-52
+                                md:h-60
+                                object-cover
+                                p-2
+                                sm:p-3
+                                md:p-4
+                                transition-transform
+                                duration-500
+                                group-hover:scale-105
+                            "
+                        />
+
+                        {/* Dark Hover Overlay */}
+                        <div
+                            className="
+                                absolute
+                                inset-0
+                                bg-black/0
+                                group-hover:bg-black/50
+                                transition-all
+                                duration-300
+                                flex
+                                items-center
+                                justify-center
+                            "
+                        >
+
+                            {/* Play Button */}
+                            <div
+                                className="
+                                    w-11
+                                    h-11
+                                    sm:w-14
+                                    sm:h-14
+                                    md:w-16
+                                    md:h-16
+                                    rounded-full
+                                    bg-indigo-500/90
+                                    flex
+                                    items-center
+                                    justify-center
+                                    opacity-0
+                                    scale-75
+                                    group-hover:opacity-100
+                                    group-hover:scale-100
+                                    transition-all
+                                    duration-300
+                                    shadow-lg
+                                "
+                            >
+                                <Play
+                                    size={18}
+                                    className="
+                                        sm:w-6
+                                        sm:h-6
+                                        md:w-7
+                                        md:h-7
+                                        text-white
+                                        ml-0.5
+                                        sm:ml-1
+                                        fill-white
+                                    "
+                                />
+                            </div>
+                        </div>
+
+                        {/* Video Label */}
+                        <div
+                            className="
+                                absolute
+                                bottom-2
+                                left-2
+                                sm:bottom-3
+                                sm:left-3
+                                px-2
+                                sm:px-3
+                                py-1
+                                sm:py-1.5
+                                rounded-full
+                                bg-black/70
+                                backdrop-blur-sm
+                                text-white
+                                text-[10px]
+                                sm:text-xs
+                                font-medium
+                                flex
+                                items-center
+                                gap-1
+                                sm:gap-2
+                            "
+                        >
+                            <Play
+                                size={9}
+                                className="
+                                    sm:w-3
+                                    sm:h-3
+                                    fill-white
+                                "
+                            />
+
+                            <span>
+                                Watch Demonstration
+                            </span>
+                        </div>
+                    </div>
+
+                    {/* =================================================
+                        TITLE
+                    ================================================= */}
+
+                    <h3
+                        className="
+                            text-lg
+                            sm:text-xl
+                            md:text-2xl
+                            font-bold
+                            text-white
+                            mt-4
+                            sm:mt-5
+                            line-clamp-2
+                        "
+                    >
+                        {demo.name}
+                    </h3>
+
+                    {/* =================================================
+                        DESCRIPTION
+                    ================================================= */}
+
+                    <p
+                        className="
+                            text-white/70
+                            text-xs
+                            sm:text-sm
+                            mt-2
+                            sm:mt-3
+                            leading-relaxed
+                            line-clamp-3
+                        "
+                    >
+                        {demo.description}
                     </p>
 
-                    <div className="flex flex-col md:flex-row justify-center items-center gap-8 max-w-7xl mx-auto">
+                    {/* =================================================
+                        WATCH BUTTON
+                    ================================================= */}
 
-                        {technicalDemonstrations.map((demo, index) => (
-                            <div
-                                key={index}
-                                onClick={() => {
-                                    if (demo.driveId || demo.videoUrl) {
-                                        setSelectedDemo(demo);
-                                    }
-                                }}
-                                className={`group ${
-                                    demo.driveId || demo.videoUrl
-                                        ? "cursor-pointer"
-                                        : "cursor-not-allowed"
-                                } bg-zinc-950 shadow-md rounded-2xl p-6 w-full max-w-sm text-center transform transition-all duration-300 hover:scale-105 hover:shadow-xl border border-white/10 hover:border-indigo-400/50`}
-                            >
+                    <div
+                        className="
+                            mt-4
+                            sm:mt-5
+                            inline-flex
+                            items-center
+                            justify-center
+                            gap-1.5
+                            sm:gap-2
+                            px-4
+                            sm:px-5
+                            py-2
+                            sm:py-2.5
+                            rounded-lg
+                            bg-indigo-400
+                            text-white
+                            text-xs
+                            sm:text-sm
+                            font-medium
+                            group-hover:bg-indigo-500
+                            transition-all
+                            duration-300
+                        "
+                    >
+                        <Play
+                            size={13}
+                            className="
+                                sm:w-4
+                                sm:h-4
+                                fill-white
+                            "
+                        />
 
-                                {/* Image Container */}
-                                <div className="relative overflow-hidden rounded-xl border-2 border-white/10">
-
-                                    <img
-                                        src={demo.img}
-                                        alt={demo.name}
-                                        className="w-full h-60 object-cover p-4 transition-transform duration-500 group-hover:scale-105"
-                                    />
-
-                                    {/* Dark Hover Overlay */}
-                                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/50 transition-all duration-300 flex items-center justify-center">
-
-                                        {/* Play Button */}
-                                        <div className="w-16 h-16 rounded-full bg-indigo-500/90 flex items-center justify-center opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 shadow-lg">
-                                            <Play
-                                                size={28}
-                                                className="text-white ml-1 fill-white"
-                                            />
-                                        </div>
-                                    </div>
-
-                                    {/* Video Label */}
-                                    <div className="absolute bottom-3 left-3 px-3 py-1.5 rounded-full bg-black/70 backdrop-blur-sm text-white text-xs font-medium flex items-center gap-2">
-                                        <Play
-                                            size={12}
-                                            className="fill-white"
-                                        />
-                                        Watch Demonstration
-                                    </div>
-                                </div>
-
-                                {/* Title */}
-                                <h3 className="text-xl md:text-2xl font-bold text-white mt-5">
-                                    {demo.name}
-                                </h3>
-
-                                {/* Description */}
-                                <p className="text-white/70 text-sm mt-3 leading-relaxed">
-                                    {demo.description}
-                                </p>
-
-                                {/* Watch Button */}
-                                <div className="mt-5 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-indigo-400 text-white text-sm font-medium group-hover:bg-indigo-500 transition-all duration-300">
-                                    <Play
-                                        size={16}
-                                        className="fill-white"
-                                    />
-                                    Watch Video
-                                </div>
-                            </div>
-                        ))}
+                        Watch Video
                     </div>
                 </div>
+            ))}
+        </div>
+    </div>
             </section>
 
             {/* =========================================================
                 VIDEO MODAL
                 ========================================================= */}
 
-            {selectedDemo && (
-                <div
-                    className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/85 backdrop-blur-md px-4 py-6"
-                    onClick={() => setSelectedDemo(null)}
-                >
-                    {/* Modal Container */}
-                    <div
-                        className="relative w-full max-w-5xl max-h-[90vh] bg-zinc-950 border border-white/10 rounded-2xl shadow-2xl overflow-hidden"
-                        onClick={(e) => e.stopPropagation()}
+           {selectedDemo && (
+    <div
+        className="
+            fixed
+            inset-0
+            z-[9999]
+            flex
+            items-center
+            justify-center
+            bg-black/90
+            backdrop-blur-md
+            p-0
+            sm:p-3
+            md:p-6
+        "
+        onClick={() => setSelectedDemo(null)}
+    >
+
+        {/* =====================================================
+            MODAL CONTAINER
+        ===================================================== */}
+
+        <div
+            className="
+                relative
+                w-full
+                h-full
+                sm:h-auto
+                sm:max-h-[96vh]
+                sm:max-w-4xl
+                md:max-w-5xl
+                bg-zinc-950
+                sm:border
+                border-white/10
+                sm:rounded-xl
+                md:rounded-2xl
+                shadow-2xl
+                overflow-hidden
+                flex
+                flex-col
+            "
+            onClick={(e) => e.stopPropagation()}
+        >
+
+            {/* =================================================
+                MODAL HEADER
+            ================================================= */}
+
+            <div
+                className="
+                    flex
+                    items-center
+                    justify-between
+                    gap-3
+                    px-3
+                    py-2.5
+                    sm:px-4
+                    sm:py-3
+                    md:px-5
+                    md:py-4
+                    border-b
+                    border-white/10
+                    shrink-0
+                "
+            >
+
+                {/* Title */}
+                <div className="min-w-0 flex-1">
+
+                    <h3
+                        className="
+                            text-sm
+                            sm:text-base
+                            md:text-xl
+                            font-bold
+                            text-white
+                            truncate
+                        "
                     >
+                        {selectedDemo.name}
+                    </h3>
 
-                        {/* Header */}
-                        <div className="flex items-center justify-between px-5 py-4 border-b border-white/10">
-                            <div>
-                                <h3 className="text-lg md:text-xl font-bold text-white">
-                                    {selectedDemo.name}
-                                </h3>
+                    <p
+                        className="
+                            text-[10px]
+                            sm:text-xs
+                            md:text-sm
+                            text-white/50
+                            mt-0.5
+                            sm:mt-1
+                        "
+                    >
+                        Technical Demonstration
+                    </p>
 
-                                <p className="text-xs md:text-sm text-white/50 mt-1">
-                                    Technical Demonstration
-                                </p>
-                            </div>
-
-                            {/* Close Button */}
-                            <button
-                                onClick={() => setSelectedDemo(null)}
-                                className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 hover:bg-red-500/80 text-white transition-all duration-300"
-                                aria-label="Close video"
-                            >
-                                <X size={21} />
-                            </button>
-                        </div>
-
-                        {/* Video Area */}
-                        <div className="w-full bg-black p-3 md:p-5">
-
-                            {selectedDemo.driveId ? (
-                                <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-black border border-white/10">
-
-                                    <iframe
-                                        src={`https://drive.google.com/file/d/${selectedDemo.driveId}/preview`}
-                                        title={selectedDemo.name}
-                                        className="absolute inset-0 w-full h-full"
-                                        allow="autoplay; fullscreen"
-                                        allowFullScreen
-                                        frameBorder="0"
-                                    />
-                                </div>
-                            ) : selectedDemo.videoUrl ? (
-                                <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-black border border-white/10">
-
-                                    <video
-                                        src={selectedDemo.videoUrl}
-                                        controls
-                                        autoPlay
-                                        playsInline
-                                        className="absolute inset-0 w-full h-full object-contain"
-                                    />
-
-                                </div>
-                            ) : (
-                                <div className="aspect-video flex items-center justify-center text-white/60">
-                                    Video coming soon
-                                </div>
-                            )}
-
-                        </div>
-
-                        {/* Bottom Information */}
-                        <div className="px-5 py-4 border-t border-white/10">
-
-                            <p className="text-white/70 text-sm leading-relaxed">
-                                {selectedDemo.description}
-                            </p>
-
-                            <div className="flex justify-end mt-4">
-                                <button
-                                    onClick={() => setSelectedDemo(null)}
-                                    className="px-5 py-2 rounded-lg bg-indigo-400 hover:bg-indigo-500 text-white text-sm font-medium transition-all"
-                                >
-                                    Close
-                                </button>
-                            </div>
-
-                        </div>
-                    </div>
                 </div>
-            )}
+
+                {/* =================================================
+                    CLOSE BUTTON
+                ================================================= */}
+
+                <button
+                    onClick={() => setSelectedDemo(null)}
+                    className="
+                        shrink-0
+                        w-8
+                        h-8
+                        sm:w-9
+                        sm:h-9
+                        md:w-10
+                        md:h-10
+                        rounded-full
+                        flex
+                        items-center
+                        justify-center
+                        bg-white/10
+                        hover:bg-red-500/80
+                        text-white
+                        transition-all
+                        duration-300
+                    "
+                    aria-label="Close video"
+                >
+                    <X
+                        size={16}
+                        className="
+                            sm:w-[18px]
+                            sm:h-[18px]
+                            md:w-[21px]
+                            md:h-[21px]
+                        "
+                    />
+                </button>
+
+            </div>
+
+
+            {/* =================================================
+                VIDEO AREA
+            ================================================= */}
+
+            <div
+                className="
+                    w-full
+                    bg-black
+                    p-1.5
+                    sm:p-2
+                    md:p-4
+                    shrink-0
+                "
+            >
+
+                {selectedDemo.driveId ? (
+
+                    /* ================================
+                       GOOGLE DRIVE VIDEO
+                    ================================= */
+
+                    <div
+                        className="
+                            relative
+                            w-full
+                            aspect-video
+                            overflow-hidden
+                            rounded-md
+                            sm:rounded-lg
+                            md:rounded-xl
+                            bg-black
+                            border
+                            border-white/10
+                        "
+                    >
+                        <iframe
+                            src={`https://drive.google.com/file/d/${selectedDemo.driveId}/preview`}
+                            title={selectedDemo.name}
+                            className="
+                                absolute
+                                inset-0
+                                w-full
+                                h-full
+                                border-0
+                            "
+                            allow="autoplay; fullscreen"
+                            allowFullScreen
+                            frameBorder="0"
+                        />
+                    </div>
+
+                ) : selectedDemo.videoUrl ? (
+
+                    /* ================================
+                       NORMAL VIDEO
+                    ================================= */
+
+                    <div
+                        className="
+                            relative
+                            w-full
+                            aspect-video
+                            overflow-hidden
+                            rounded-md
+                            sm:rounded-lg
+                            md:rounded-xl
+                            bg-black
+                            border
+                            border-white/10
+                        "
+                    >
+                        <video
+                            src={selectedDemo.videoUrl}
+                            controls
+                            autoPlay
+                            playsInline
+                            className="
+                                absolute
+                                inset-0
+                                w-full
+                                h-full
+                                object-contain
+                            "
+                        />
+                    </div>
+
+                ) : (
+
+                    /* ================================
+                       VIDEO NOT AVAILABLE
+                    ================================= */
+
+                    <div
+                        className="
+                            w-full
+                            aspect-video
+                            flex
+                            items-center
+                            justify-center
+                            text-white/60
+                            text-xs
+                            sm:text-sm
+                        "
+                    >
+                        Video coming soon
+                    </div>
+
+                )}
+
+            </div>
+
+
+            {/* =================================================
+                BOTTOM INFORMATION
+            ================================================= */}
+
+            <div
+                className="
+                    px-3
+                    py-3
+                    sm:px-4
+                    sm:py-4
+                    md:px-5
+                    md:py-4
+                    border-t
+                    border-white/10
+                    overflow-y-auto
+                    flex-1
+                "
+            >
+
+                {/* Description */}
+
+                <p
+                    className="
+                        text-white/70
+                        text-xs
+                        sm:text-sm
+                        leading-relaxed
+                    "
+                >
+                    {selectedDemo.description}
+                </p>
+
+
+                {/* Close Button */}
+
+                <div
+                    className="
+                        flex
+                        justify-end
+                        mt-3
+                        sm:mt-4
+                    "
+                >
+                    <button
+                        onClick={() => setSelectedDemo(null)}
+                        className="
+                            w-full
+                            sm:w-auto
+                            px-4
+                            sm:px-5
+                            py-2
+                            rounded-lg
+                            bg-indigo-400
+                            hover:bg-indigo-500
+                            text-white
+                            text-xs
+                            sm:text-sm
+                            font-medium
+                            transition-all
+                        "
+                    >
+                        Close
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+)}
         </>
     );
 };

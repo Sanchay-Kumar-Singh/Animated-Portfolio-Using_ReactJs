@@ -7,9 +7,17 @@ import { motion } from "framer-motion";
 export default function HeroSection() {
   const ref = useRef(null);
 
+  // const handleViewResume = () => {
+  //   window.open("/Sanchay_Kumar_Singh_Resume(2026).pdf", "_blank", "noopener,noreferrer");
+  // };
   const handleViewResume = () => {
-    window.open("/Sanchay_Kumar_Singh_Resume(2026).pdf", "_blank", "noopener,noreferrer");
-  };
+  window.open(
+    "/Sanchay_Kumar_Singh_Resume(2026).pdf",
+    "_blank",
+    "noopener,noreferrer"
+  );
+};
+  
 
   return (
     <div className="w-full min-h-screen text-white flex items-center px-6 py-12 md:py-20 md:-mt-10" id="hero">
